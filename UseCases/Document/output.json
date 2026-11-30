@@ -1,0 +1,3198 @@
+[
+    {
+        "keuringsdatum": "2024-09-09",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_4d63310b-78c7-4629-bbf5-c98d6bd6503d"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET72005_Elec.Keuring_verslag_2024.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2024-09-09"
+        },
+        "naam": "MET72005_Elec.Keuring_verslag_2024",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_4d63310b-78c7-4629-bbf5-c98d6bd6503d-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_4d63310b-78c7-4629-bbf5-c98d6bd6503d",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "4d63310b-78c7-4629-bbf5-c98d6bd6503d-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_4d63310b-78c7-4629-bbf5-c98d6bd6503d"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2026-03-06",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_df16d020-0c1f-4e28-b685-5f9b359bc823"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET11010-MET12001_Elec.Keuring_verslag_2026-a8636e03-0aa7-443a-9514-b2aa69f65b63.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2026-03-06"
+        },
+        "naam": "MET11010-MET12001_Elec.Keuring_verslag_2026-a8636e03-0aa7-443a-9514-b2aa69f65b63",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_df16d020-0c1f-4e28-b685-5f9b359bc823-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_df16d020-0c1f-4e28-b685-5f9b359bc823",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "df16d020-0c1f-4e28-b685-5f9b359bc823-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_df16d020-0c1f-4e28-b685-5f9b359bc823"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2024-09-19",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_c23a660a-7f50-47e1-bfe4-bab2d990117f"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET22004_Elec.Keuring_verslag_2024.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2024-09-19"
+        },
+        "naam": "MET22004_Elec.Keuring_verslag_2024",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_c23a660a-7f50-47e1-bfe4-bab2d990117f-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_c23a660a-7f50-47e1-bfe4-bab2d990117f",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "c23a660a-7f50-47e1-bfe4-bab2d990117f-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_c23a660a-7f50-47e1-bfe4-bab2d990117f"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2023-07-12",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_84e8611c-426f-4458-94c2-f586278287ad"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET11011-Poederlee_Elec.Keuring_verslag_12072023.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2023-07-12"
+        },
+        "naam": "MET11011-Poederlee_Elec.Keuring_verslag_12072023",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_84e8611c-426f-4458-94c2-f586278287ad-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_84e8611c-426f-4458-94c2-f586278287ad",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "84e8611c-426f-4458-94c2-f586278287ad-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_84e8611c-426f-4458-94c2-f586278287ad"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2023-07-12",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_bbbd20ef-cff8-479e-a6a5-4d24e5124256"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET41013-Dendermonde_Elec.Keuring_verslag_12072023.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2023-07-12"
+        },
+        "naam": "MET41013-Dendermonde_Elec.Keuring_verslag_12072023",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_bbbd20ef-cff8-479e-a6a5-4d24e5124256-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_bbbd20ef-cff8-479e-a6a5-4d24e5124256",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "bbbd20ef-cff8-479e-a6a5-4d24e5124256-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_bbbd20ef-cff8-479e-a6a5-4d24e5124256"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2026-03-06",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_8b8b157a-e550-488c-a5a4-48e515b10a85"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET41010_Elec.Keuring_verslag_2026-b26a742e-3008-44c6-a820-4536ca23abca.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2026-03-06"
+        },
+        "naam": "MET41010_Elec.Keuring_verslag_2026",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_8b8b157a-e550-488c-a5a4-48e515b10a85-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_8b8b157a-e550-488c-a5a4-48e515b10a85",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "8b8b157a-e550-488c-a5a4-48e515b10a85-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_8b8b157a-e550-488c-a5a4-48e515b10a85"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2022-12-06",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_c444f457-ab04-475c-93e2-90f3b69f5ad8"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET71010 Peer Keuringsrapport elektrische installatie 06.12.2022.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2022-12-06"
+        },
+        "naam": "MET71010_Elec.Keuring_verslag_2022",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_c444f457-ab04-475c-93e2-90f3b69f5ad8-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_c444f457-ab04-475c-93e2-90f3b69f5ad8",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "c444f457-ab04-475c-93e2-90f3b69f5ad8-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_c444f457-ab04-475c-93e2-90f3b69f5ad8"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2024-09-13",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_4e14c81e-2796-4e71-8321-b88b737ad339"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET31011_Elec.Keuring_verslag_2024.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2024-09-13"
+        },
+        "naam": "MET31011_Elec.Keuring_verslag_2024",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_4e14c81e-2796-4e71-8321-b88b737ad339-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_4e14c81e-2796-4e71-8321-b88b737ad339",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "4e14c81e-2796-4e71-8321-b88b737ad339-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_4e14c81e-2796-4e71-8321-b88b737ad339"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2024-09-09",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_a606d040-da06-4ec4-85ca-ff773c35c835"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET12007_Elec.Keuring_verslag_2024.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2024-09-09"
+        },
+        "naam": "MET12007_Elec.Keuring_verslag_2024",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_a606d040-da06-4ec4-85ca-ff773c35c835-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_a606d040-da06-4ec4-85ca-ff773c35c835",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "a606d040-da06-4ec4-85ca-ff773c35c835-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_a606d040-da06-4ec4-85ca-ff773c35c835"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2024-10-08",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_28b40220-e9c7-4a4b-a82a-39aa466ce33f"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET11007_Elec.Keuring_verslag_2024.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2024-10-08"
+        },
+        "naam": "MET11007_Elec.Keuring_verslag_2024",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_28b40220-e9c7-4a4b-a82a-39aa466ce33f-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_28b40220-e9c7-4a4b-a82a-39aa466ce33f",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "28b40220-e9c7-4a4b-a82a-39aa466ce33f-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_28b40220-e9c7-4a4b-a82a-39aa466ce33f"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2022-09-16",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_17905f25-81a3-4ab8-9b09-408aeedde91e"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET31012 Wielsbeke Keuringsrapport elektrische installatie 16.09.2022.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2022-09-16"
+        },
+        "naam": "MET31012_Elec.Keuring_verslag_2022",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_17905f25-81a3-4ab8-9b09-408aeedde91e-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_17905f25-81a3-4ab8-9b09-408aeedde91e",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "17905f25-81a3-4ab8-9b09-408aeedde91e-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_17905f25-81a3-4ab8-9b09-408aeedde91e"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2024-10-08",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_bd3d4f90-6564-4437-a9de-e3f90a33f10d"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET12003_Elec.Keuring_verslag_2024.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2024-10-08"
+        },
+        "naam": "MET12003_Elec.Keuring_verslag_2024",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_bd3d4f90-6564-4437-a9de-e3f90a33f10d-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_bd3d4f90-6564-4437-a9de-e3f90a33f10d",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "bd3d4f90-6564-4437-a9de-e3f90a33f10d-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_bd3d4f90-6564-4437-a9de-e3f90a33f10d"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2026-03-04",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_3428485d-b6ca-4f76-a4eb-9bf1e305476d"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET31002_Elec.Keuring_verslag_2026-3937f68b-31ad-460a-b3ba-1c885eaed5e4.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2026-03-04"
+        },
+        "naam": "MET31002_Elec.Keuring_verslag_2026",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_3428485d-b6ca-4f76-a4eb-9bf1e305476d-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_3428485d-b6ca-4f76-a4eb-9bf1e305476d",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "3428485d-b6ca-4f76-a4eb-9bf1e305476d-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_3428485d-b6ca-4f76-a4eb-9bf1e305476d"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2026-03-06",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_2f2e416e-98a8-4c82-b049-6dec6fba4dd0"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET11003_Elec.Keuring_verslag_2026-df8df278-48ef-44d8-9660-d3e100a3911c.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2026-03-06"
+        },
+        "naam": "MET11003_Elec.Keuring_verslag_2026",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_2f2e416e-98a8-4c82-b049-6dec6fba4dd0-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_2f2e416e-98a8-4c82-b049-6dec6fba4dd0",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "2f2e416e-98a8-4c82-b049-6dec6fba4dd0-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_2f2e416e-98a8-4c82-b049-6dec6fba4dd0"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2026-03-09",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_942753ca-10a6-4a12-bac8-3ac5f1c556a5"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET42001_Elec.Keuring_verslag_2026-7ceb2c53-0ece-4b9a-8434-0019b3e7e943.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2026-03-09"
+        },
+        "naam": "MET42001_Elec.Keuring_verslag_2026",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_942753ca-10a6-4a12-bac8-3ac5f1c556a5-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_942753ca-10a6-4a12-bac8-3ac5f1c556a5",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "942753ca-10a6-4a12-bac8-3ac5f1c556a5-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_942753ca-10a6-4a12-bac8-3ac5f1c556a5"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2023-07-12",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_12381695-ef04-4d61-aedf-76d27245b74e"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET21010 Kumtich Keuringsrapport elektrische installatie 12.07.2023.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2023-07-12"
+        },
+        "naam": "MET21010_Elec.Keuring_verslag_2023",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_12381695-ef04-4d61-aedf-76d27245b74e-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_12381695-ef04-4d61-aedf-76d27245b74e",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "12381695-ef04-4d61-aedf-76d27245b74e-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_12381695-ef04-4d61-aedf-76d27245b74e"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2023-11-21",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_57666df9-c23d-4d5c-95bd-cb8e24cf327e"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET72007_Elec.Keuring_verslag_2023.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2023-11-21"
+        },
+        "naam": "MET72007_Elec.Keuring_verslag_2023",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_57666df9-c23d-4d5c-95bd-cb8e24cf327e-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_57666df9-c23d-4d5c-95bd-cb8e24cf327e",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "57666df9-c23d-4d5c-95bd-cb8e24cf327e-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_57666df9-c23d-4d5c-95bd-cb8e24cf327e"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2024-09-24",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_11afcae8-a2c7-4bc3-901f-5bdc2d65d0a7"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET21008_Elec.Keuring_verslag_2024.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2024-09-24"
+        },
+        "naam": "MET21008_Elec.Keuring_verslag_2024",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_11afcae8-a2c7-4bc3-901f-5bdc2d65d0a7-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_11afcae8-a2c7-4bc3-901f-5bdc2d65d0a7",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "11afcae8-a2c7-4bc3-901f-5bdc2d65d0a7-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_11afcae8-a2c7-4bc3-901f-5bdc2d65d0a7"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2024-09-19",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_6756c8dd-5a14-45d8-88a1-85ca71797b07"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET31008_Elec.Keuring_verslag_2024.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2024-09-19"
+        },
+        "naam": "MET31008_Elec.Keuring_verslag_2024",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_6756c8dd-5a14-45d8-88a1-85ca71797b07-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_6756c8dd-5a14-45d8-88a1-85ca71797b07",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "6756c8dd-5a14-45d8-88a1-85ca71797b07-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_6756c8dd-5a14-45d8-88a1-85ca71797b07"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2026-03-09",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_0e890e24-9c32-41c0-8f4d-131fdd0641ea"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET21006_Elec.Keuring_verslag_2026-a9f5da75-334d-4a30-ab99-f448f411dc27.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2026-03-09"
+        },
+        "naam": "MET21006_Elec.Keuring_verslag_2026",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_0e890e24-9c32-41c0-8f4d-131fdd0641ea-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_0e890e24-9c32-41c0-8f4d-131fdd0641ea",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "0e890e24-9c32-41c0-8f4d-131fdd0641ea-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_0e890e24-9c32-41c0-8f4d-131fdd0641ea"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2026-01-26",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_c12c648b-9cec-41bd-a15b-26db41175dfd"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET32010_Elec.Keuring_verslag_2026-7bb796af-0aa2-4dae-92fa-51c6fa9b9a89.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2026-01-26"
+        },
+        "naam": "MET32010_Elec.Keuring_verslag_2026",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_c12c648b-9cec-41bd-a15b-26db41175dfd-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_c12c648b-9cec-41bd-a15b-26db41175dfd",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "c12c648b-9cec-41bd-a15b-26db41175dfd-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_c12c648b-9cec-41bd-a15b-26db41175dfd"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2023-07-24",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_c3a54346-ab33-4fe7-a805-00355394ada7"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET22006_Elec.Keuring_verslag_2023.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2023-07-24"
+        },
+        "naam": "MET22006_Elec.Keuring_verslag_2023",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_c3a54346-ab33-4fe7-a805-00355394ada7-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_c3a54346-ab33-4fe7-a805-00355394ada7",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "c3a54346-ab33-4fe7-a805-00355394ada7-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_c3a54346-ab33-4fe7-a805-00355394ada7"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2024-09-19",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_9b607cff-95b1-46b0-bf35-e3cbbfc2573f"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET21007_Elec.Keuring_verslag_2024.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2024-09-19"
+        },
+        "naam": "MET21007_Elec.Keuring_verslag_2024",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_9b607cff-95b1-46b0-bf35-e3cbbfc2573f-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_9b607cff-95b1-46b0-bf35-e3cbbfc2573f",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "9b607cff-95b1-46b0-bf35-e3cbbfc2573f-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_9b607cff-95b1-46b0-bf35-e3cbbfc2573f"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2025-03-31",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_2497e22a-9c76-42dd-8dac-033c623a9731"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET72009_Elec.Keuring_verslag_2025.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2025-03-31"
+        },
+        "naam": "MET72009_Elec.Keuring_verslag_2025",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_2497e22a-9c76-42dd-8dac-033c623a9731-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_2497e22a-9c76-42dd-8dac-033c623a9731",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "2497e22a-9c76-42dd-8dac-033c623a9731-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_2497e22a-9c76-42dd-8dac-033c623a9731"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2024-09-19",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_69b731db-e458-44c7-aa6a-4287bf906a37"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET22001_Elec.Keuring_verslag_2024.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2024-09-19"
+        },
+        "naam": "MET22001_Elec.Keuring_verslag_2024",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_69b731db-e458-44c7-aa6a-4287bf906a37-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_69b731db-e458-44c7-aa6a-4287bf906a37",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "69b731db-e458-44c7-aa6a-4287bf906a37-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_69b731db-e458-44c7-aa6a-4287bf906a37"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2024-10-08",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_4a2ada2f-907b-48f3-af12-62833c999ccd"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET41009_Elec.Keuring_verslag_2024.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2024-10-08"
+        },
+        "naam": "MET41009_Elec.Keuring_verslag_2024",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_4a2ada2f-907b-48f3-af12-62833c999ccd-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_4a2ada2f-907b-48f3-af12-62833c999ccd",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "4a2ada2f-907b-48f3-af12-62833c999ccd-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_4a2ada2f-907b-48f3-af12-62833c999ccd"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2024-09-19",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_95180538-31ad-489c-a07b-3449fbc8335d"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET22003_Elec.Keuring_verslag_2024.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2024-09-19"
+        },
+        "naam": "MET22003_Elec.Keuring_verslag_2024",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_95180538-31ad-489c-a07b-3449fbc8335d-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_95180538-31ad-489c-a07b-3449fbc8335d",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "95180538-31ad-489c-a07b-3449fbc8335d-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_95180538-31ad-489c-a07b-3449fbc8335d"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2023-07-12",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_34b83080-a4e3-4585-83e3-02d2442d23e2"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET31015-Poperinge_Elec.Keuring_verslag_12072023.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2023-07-12"
+        },
+        "naam": "MET31015_Elec.Keuring_verslag_2023",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_34b83080-a4e3-4585-83e3-02d2442d23e2-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_34b83080-a4e3-4585-83e3-02d2442d23e2",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "34b83080-a4e3-4585-83e3-02d2442d23e2-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_34b83080-a4e3-4585-83e3-02d2442d23e2"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2024-09-13",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_8dd4cbaa-5204-4942-ba6b-10e11d6f8918"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET42006_Elec.Keuring_verslag_2024.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2024-09-13"
+        },
+        "naam": "MET42006_Elec.Keuring_verslag_2024",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_8dd4cbaa-5204-4942-ba6b-10e11d6f8918-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_8dd4cbaa-5204-4942-ba6b-10e11d6f8918",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "8dd4cbaa-5204-4942-ba6b-10e11d6f8918-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_8dd4cbaa-5204-4942-ba6b-10e11d6f8918"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2024-09-19",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_313a72a8-eeb7-44d0-8435-f377677f1b91"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET31004_Elec.Keuring_verslag_2024.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2024-09-19"
+        },
+        "naam": "MET31004_Elec.Keuring_verslag_2024",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_313a72a8-eeb7-44d0-8435-f377677f1b91-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_313a72a8-eeb7-44d0-8435-f377677f1b91",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "313a72a8-eeb7-44d0-8435-f377677f1b91-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_313a72a8-eeb7-44d0-8435-f377677f1b91"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2024-10-08",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_c0876aa9-a715-4dc0-affd-0ebb1e789795"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET11008_Elec.Keuring_verslag_2024.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2024-10-08"
+        },
+        "naam": "MET11008_Elec.Keuring_verslag_2024",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_c0876aa9-a715-4dc0-affd-0ebb1e789795-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_c0876aa9-a715-4dc0-affd-0ebb1e789795",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "c0876aa9-a715-4dc0-affd-0ebb1e789795-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_c0876aa9-a715-4dc0-affd-0ebb1e789795"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2026-03-06",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_e8308110-b669-49b0-b85e-0ec138ed4b29"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET71003_Elec.Keuring_verslag_2026-6ae8ed09-cb1f-424a-8693-ca9ca8b75144.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2026-03-06"
+        },
+        "naam": "MET71003_Elec.Keuring_verslag_2026",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_e8308110-b669-49b0-b85e-0ec138ed4b29-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_e8308110-b669-49b0-b85e-0ec138ed4b29",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "e8308110-b669-49b0-b85e-0ec138ed4b29-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_e8308110-b669-49b0-b85e-0ec138ed4b29"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2026-03-06",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_bf1f00c0-55d5-4f37-9cba-8ff340f78cf6"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET11010-MET12001_Elec.Keuring_verslag_2026-737882be-87ed-492c-a059-8a11f7f6fc41.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2026-03-06"
+        },
+        "naam": "MET11010-MET12001_Elec.Keuring_verslag_2026-737882be-87ed-492c-a059-8a11f7f6fc41",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_bf1f00c0-55d5-4f37-9cba-8ff340f78cf6-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_bf1f00c0-55d5-4f37-9cba-8ff340f78cf6",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "bf1f00c0-55d5-4f37-9cba-8ff340f78cf6-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_bf1f00c0-55d5-4f37-9cba-8ff340f78cf6"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2024-09-13",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_1a651a70-46b3-42bc-99e3-26c8f188f631"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET31010_Elec.Keuring_verslag_2024.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2024-09-13"
+        },
+        "naam": "MET31010_Elec.Keuring_verslag_2024",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_1a651a70-46b3-42bc-99e3-26c8f188f631-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_1a651a70-46b3-42bc-99e3-26c8f188f631",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "1a651a70-46b3-42bc-99e3-26c8f188f631-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_1a651a70-46b3-42bc-99e3-26c8f188f631"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2024-09-16",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_c64ec676-2a93-433d-b6c0-bb1ef85c2a75"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET21003_Elec.Keuring_verslag_2024.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2024-09-16"
+        },
+        "naam": "MET21003_Elec.Keuring_verslag_2024",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_c64ec676-2a93-433d-b6c0-bb1ef85c2a75-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_c64ec676-2a93-433d-b6c0-bb1ef85c2a75",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "c64ec676-2a93-433d-b6c0-bb1ef85c2a75-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_c64ec676-2a93-433d-b6c0-bb1ef85c2a75"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2024-09-24",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_af54448f-829b-4666-a0dc-cab80e0f24cd"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET71006_Elec.Keuring_verslag_2024.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2024-09-24"
+        },
+        "naam": "MET71006_Elec.Keuring_verslag_2024",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_af54448f-829b-4666-a0dc-cab80e0f24cd-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_af54448f-829b-4666-a0dc-cab80e0f24cd",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "af54448f-829b-4666-a0dc-cab80e0f24cd-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_af54448f-829b-4666-a0dc-cab80e0f24cd"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2026-03-06",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_2bf6df28-8688-453c-82b7-aa2b0b70a154"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET32006_Elec.Keuring_verslag_2026-60b126a8-e9c3-4a80-8231-3d3264a96594.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2026-03-06"
+        },
+        "naam": "MET32006_Elec.Keuring_verslag_2026",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_2bf6df28-8688-453c-82b7-aa2b0b70a154-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_2bf6df28-8688-453c-82b7-aa2b0b70a154",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "2bf6df28-8688-453c-82b7-aa2b0b70a154-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_2bf6df28-8688-453c-82b7-aa2b0b70a154"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2026-03-04",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_00a73b6d-7456-4b6a-bef6-6dcba52efa8f"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET42005_Elec.Keuring_verslag_2026-603e9cd0-4eb6-4e54-8c5d-226c2979020b.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2026-03-04"
+        },
+        "naam": "MET42005_Elec.Keuring_verslag_2026",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_00a73b6d-7456-4b6a-bef6-6dcba52efa8f-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_00a73b6d-7456-4b6a-bef6-6dcba52efa8f",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "00a73b6d-7456-4b6a-bef6-6dcba52efa8f-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_00a73b6d-7456-4b6a-bef6-6dcba52efa8f"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2023-07-12",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_3631b589-587a-4b42-ac33-95cc776bb730"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET42008_Elec.Keuring_verslag_2023.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2023-07-12"
+        },
+        "naam": "MET42008_Elec.Keuring_verslag_2023",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_3631b589-587a-4b42-ac33-95cc776bb730-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_3631b589-587a-4b42-ac33-95cc776bb730",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "3631b589-587a-4b42-ac33-95cc776bb730-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_3631b589-587a-4b42-ac33-95cc776bb730"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2024-10-08",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_d1e291df-dac1-4d8b-a815-5b5de0c74569"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET41002_Elec.Keuring_verslag_2024.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2024-10-08"
+        },
+        "naam": "MET41002_Elec.Keuring_verslag_2024",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_d1e291df-dac1-4d8b-a815-5b5de0c74569-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_d1e291df-dac1-4d8b-a815-5b5de0c74569",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "d1e291df-dac1-4d8b-a815-5b5de0c74569-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_d1e291df-dac1-4d8b-a815-5b5de0c74569"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2024-10-15",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_9f7806c4-ad11-474b-8b63-cd249b5d6159"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET71008_Elec.Keuring_verslag_2024.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2024-10-15"
+        },
+        "naam": "MET71008_Elec.Keuring_verslag_2024",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_9f7806c4-ad11-474b-8b63-cd249b5d6159-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_9f7806c4-ad11-474b-8b63-cd249b5d6159",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "9f7806c4-ad11-474b-8b63-cd249b5d6159-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_9f7806c4-ad11-474b-8b63-cd249b5d6159"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2024-09-19",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_b75d8238-22ba-4942-bc49-560a5995c3a1"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET42003_Elec.Keuring_verslag_2024.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2024-09-19"
+        },
+        "naam": "MET42003_Elec.Keuring_verslag_2024",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_b75d8238-22ba-4942-bc49-560a5995c3a1-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_b75d8238-22ba-4942-bc49-560a5995c3a1",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "b75d8238-22ba-4942-bc49-560a5995c3a1-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_b75d8238-22ba-4942-bc49-560a5995c3a1"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2024-03-06",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_c68ab5a5-6ad4-4468-9e2b-848970055e18"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET21012-Overijse_Elec.Keuring_verslag_06032024.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2024-03-06"
+        },
+        "naam": "MET21012_Elec.Keuring_verslag_2024",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_c68ab5a5-6ad4-4468-9e2b-848970055e18-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_c68ab5a5-6ad4-4468-9e2b-848970055e18",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "c68ab5a5-6ad4-4468-9e2b-848970055e18-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_c68ab5a5-6ad4-4468-9e2b-848970055e18"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2024-09-24",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_52a45dc7-312e-4d8d-820f-57852b4aad51"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET71004_Elec.Keuring_verslag_2024.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2024-09-24"
+        },
+        "naam": "MET71004_Elec.Keuring_verslag_2024",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_52a45dc7-312e-4d8d-820f-57852b4aad51-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_52a45dc7-312e-4d8d-820f-57852b4aad51",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "52a45dc7-312e-4d8d-820f-57852b4aad51-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_52a45dc7-312e-4d8d-820f-57852b4aad51"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2023-07-12",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_993f97bf-2cfe-4626-a334-395567e130dc"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET42007_Elec.Keuring_verslag_2023.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2023-07-12"
+        },
+        "naam": "MET42007_Elec.Keuring_verslag_2023",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_993f97bf-2cfe-4626-a334-395567e130dc-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_993f97bf-2cfe-4626-a334-395567e130dc",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "993f97bf-2cfe-4626-a334-395567e130dc-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_993f97bf-2cfe-4626-a334-395567e130dc"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2023-07-12",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_a3d928cd-2953-4ab9-b1d2-0b2428cd8235"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET71011-Tessenderlo_Elec.Keuring_verslag_11072023.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2023-07-12"
+        },
+        "naam": "MET71011_Elec.Keuring_verslag_2023",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_a3d928cd-2953-4ab9-b1d2-0b2428cd8235-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_a3d928cd-2953-4ab9-b1d2-0b2428cd8235",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "a3d928cd-2953-4ab9-b1d2-0b2428cd8235-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_a3d928cd-2953-4ab9-b1d2-0b2428cd8235"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2024-09-09",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_fe1e8a0f-285f-46a8-91fe-74dd05d42939"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET12006_Elec.Keuring_verslag_2024.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2024-09-09"
+        },
+        "naam": "MET12006_Elec.Keuring_verslag_2024",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_fe1e8a0f-285f-46a8-91fe-74dd05d42939-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_fe1e8a0f-285f-46a8-91fe-74dd05d42939",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "fe1e8a0f-285f-46a8-91fe-74dd05d42939-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_fe1e8a0f-285f-46a8-91fe-74dd05d42939"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2024-10-08",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_97b73ea7-058e-44ba-b6c9-6562fc5f7c90"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET41011_Elec.Keuring_verslag_2024.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2024-10-08"
+        },
+        "naam": "MET41011_Elec.Keuring_verslag_2024",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_97b73ea7-058e-44ba-b6c9-6562fc5f7c90-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_97b73ea7-058e-44ba-b6c9-6562fc5f7c90",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "97b73ea7-058e-44ba-b6c9-6562fc5f7c90-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_97b73ea7-058e-44ba-b6c9-6562fc5f7c90"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2022-08-25",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_c684a39f-ea90-4bcc-b819-d4eb9fb50058"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET41012 Zwalm Keuringsrapport elektrische installatie 25.08.2022.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2022-08-25"
+        },
+        "naam": "MET41012_Elec.Keuring_verslag_2022",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_c684a39f-ea90-4bcc-b819-d4eb9fb50058-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_c684a39f-ea90-4bcc-b819-d4eb9fb50058",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "c684a39f-ea90-4bcc-b819-d4eb9fb50058-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_c684a39f-ea90-4bcc-b819-d4eb9fb50058"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2024-09-23",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_2d158898-fadf-48bd-9e3a-c0ae0d30dd0d"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET71002_Elec.Keuring_verslag_2024.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2024-09-23"
+        },
+        "naam": "MET71002_Elec.Keuring_verslag_2024",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_2d158898-fadf-48bd-9e3a-c0ae0d30dd0d-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_2d158898-fadf-48bd-9e3a-c0ae0d30dd0d",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "2d158898-fadf-48bd-9e3a-c0ae0d30dd0d-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_2d158898-fadf-48bd-9e3a-c0ae0d30dd0d"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2024-10-08",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_0ecd3325-0ea2-402b-b0a4-d5b148eeff33"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET11002_Elec.Keuring_verslag_2024.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2024-10-08"
+        },
+        "naam": "MET11002_Elec.Keuring_verslag_2024",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_0ecd3325-0ea2-402b-b0a4-d5b148eeff33-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_0ecd3325-0ea2-402b-b0a4-d5b148eeff33",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "0ecd3325-0ea2-402b-b0a4-d5b148eeff33-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_0ecd3325-0ea2-402b-b0a4-d5b148eeff33"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2024-10-08",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_b7951873-1204-43e3-8bf5-08a7a1c670d1"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET11001_Elec.Keuring_verslag_2024.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2024-10-08"
+        },
+        "naam": "MET11001_Elec.Keuring_verslag_2024",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_b7951873-1204-43e3-8bf5-08a7a1c670d1-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_b7951873-1204-43e3-8bf5-08a7a1c670d1",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "b7951873-1204-43e3-8bf5-08a7a1c670d1-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_b7951873-1204-43e3-8bf5-08a7a1c670d1"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2026-03-04",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_a4e43858-333e-4705-8083-9959c23eca69"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET31001_Elec.Keuring_verslag_2026-6187da18-b336-4897-a46e-c8c529c17505.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2026-03-04"
+        },
+        "naam": "MET31001_Elec.Keuring_verslag_2026",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_a4e43858-333e-4705-8083-9959c23eca69-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_a4e43858-333e-4705-8083-9959c23eca69",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "a4e43858-333e-4705-8083-9959c23eca69-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_a4e43858-333e-4705-8083-9959c23eca69"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2024-09-13",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_e8e3016e-4ef0-4e35-8715-5d743375de18"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET72004_Elec.Keuring_verslag_2024.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2024-09-13"
+        },
+        "naam": "MET72004_Elec.Keuring_verslag_2024",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_e8e3016e-4ef0-4e35-8715-5d743375de18-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_e8e3016e-4ef0-4e35-8715-5d743375de18",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "e8e3016e-4ef0-4e35-8715-5d743375de18-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_e8e3016e-4ef0-4e35-8715-5d743375de18"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2024-09-24",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_9cfead35-8b0c-44ee-832c-1e9e2419c8ef"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET71007_Elec.Keuring_verslag_2024.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2024-09-24"
+        },
+        "naam": "MET71007_Elec.Keuring_verslag_2024",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_9cfead35-8b0c-44ee-832c-1e9e2419c8ef-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_9cfead35-8b0c-44ee-832c-1e9e2419c8ef",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "9cfead35-8b0c-44ee-832c-1e9e2419c8ef-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_9cfead35-8b0c-44ee-832c-1e9e2419c8ef"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2023-07-24",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_c94f56e7-6c6e-4034-b559-e4215d41cec7"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET22007_Elec.Keuring_verslag_2023.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2023-07-24"
+        },
+        "naam": "MET22007_Elec.Keuring_verslag_2023",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_c94f56e7-6c6e-4034-b559-e4215d41cec7-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_c94f56e7-6c6e-4034-b559-e4215d41cec7",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "c94f56e7-6c6e-4034-b559-e4215d41cec7-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_c94f56e7-6c6e-4034-b559-e4215d41cec7"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2024-09-24",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_fa5b7d67-ab3b-4ae7-b074-ebb02deba00a"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET71001_Elec.Keuring_verslag_2024.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2024-09-24"
+        },
+        "naam": "MET71001_Elec.Keuring_verslag_2024",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_fa5b7d67-ab3b-4ae7-b074-ebb02deba00a-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_fa5b7d67-ab3b-4ae7-b074-ebb02deba00a",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "fa5b7d67-ab3b-4ae7-b074-ebb02deba00a-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_fa5b7d67-ab3b-4ae7-b074-ebb02deba00a"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2024-09-24",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_c794e895-5c2f-416e-9aa4-35286f071dad"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET72002_Elec.Keuring_verslag_2024.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2024-09-24"
+        },
+        "naam": "MET72002_Elec.Keuring_verslag_2024",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_c794e895-5c2f-416e-9aa4-35286f071dad-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_c794e895-5c2f-416e-9aa4-35286f071dad",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "c794e895-5c2f-416e-9aa4-35286f071dad-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_c794e895-5c2f-416e-9aa4-35286f071dad"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2024-09-24",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_e4b64fbe-9ac4-469a-a8ab-220ed693e48a"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET71005_Elec.Keuring_verslag_2024.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2024-09-24"
+        },
+        "naam": "MET71005_Elec.Keuring_verslag_2024",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_e4b64fbe-9ac4-469a-a8ab-220ed693e48a-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_e4b64fbe-9ac4-469a-a8ab-220ed693e48a",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "e4b64fbe-9ac4-469a-a8ab-220ed693e48a-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_e4b64fbe-9ac4-469a-a8ab-220ed693e48a"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2024-10-08",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_c3ff9abc-1562-427f-b07a-6c196715b0ae"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET41005_Elec.Keuring_verslag_2024.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2024-10-08"
+        },
+        "naam": "MET41005_Elec.Keuring_verslag_2024",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_c3ff9abc-1562-427f-b07a-6c196715b0ae-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_c3ff9abc-1562-427f-b07a-6c196715b0ae",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "c3ff9abc-1562-427f-b07a-6c196715b0ae-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_c3ff9abc-1562-427f-b07a-6c196715b0ae"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2024-09-19",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_8fc3e7a8-0f44-4476-acdc-3eac78711f96"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET21001_Elec.Keuring_verslag_2024.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2024-09-19"
+        },
+        "naam": "MET21001_Elec.Keuring_verslag_2024",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_8fc3e7a8-0f44-4476-acdc-3eac78711f96-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_8fc3e7a8-0f44-4476-acdc-3eac78711f96",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "8fc3e7a8-0f44-4476-acdc-3eac78711f96-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_8fc3e7a8-0f44-4476-acdc-3eac78711f96"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2023-07-12",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_6c3b5464-0e12-4e78-87f4-7fe892f17dc1"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET31016-Houthulst_Elec.Keuring_verslag_12072023.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2023-07-12"
+        },
+        "naam": "MET31016_Elec.Keuring_verslag_2023",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_6c3b5464-0e12-4e78-87f4-7fe892f17dc1-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_6c3b5464-0e12-4e78-87f4-7fe892f17dc1",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "6c3b5464-0e12-4e78-87f4-7fe892f17dc1-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_6c3b5464-0e12-4e78-87f4-7fe892f17dc1"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2022-09-23",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_1a71196d-ffa4-425a-962b-19e8651be489"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET31013 Heuvelland Keuringsrapport elektrische installatie 23.09.2022.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2022-09-23"
+        },
+        "naam": "MET31013_Elec.Keuring_verslag_2022",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_1a71196d-ffa4-425a-962b-19e8651be489-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_1a71196d-ffa4-425a-962b-19e8651be489",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "1a71196d-ffa4-425a-962b-19e8651be489-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_1a71196d-ffa4-425a-962b-19e8651be489"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2024-10-08",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_a3710fc6-2a00-41f4-9218-a9a9bf126765"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET11005_Elec.Keuring_verslag_2024.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2024-10-08"
+        },
+        "naam": "MET11005_Elec.Keuring_verslag_2024",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_a3710fc6-2a00-41f4-9218-a9a9bf126765-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_a3710fc6-2a00-41f4-9218-a9a9bf126765",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "a3710fc6-2a00-41f4-9218-a9a9bf126765-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_a3710fc6-2a00-41f4-9218-a9a9bf126765"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2024-09-19",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_80bec970-f589-4a4f-b753-862a09c2fc09"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET22002_Elec.Keuring_verslag_2024.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2024-09-19"
+        },
+        "naam": "MET22002_Elec.Keuring_verslag_2024",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_80bec970-f589-4a4f-b753-862a09c2fc09-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_80bec970-f589-4a4f-b753-862a09c2fc09",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "80bec970-f589-4a4f-b753-862a09c2fc09-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_80bec970-f589-4a4f-b753-862a09c2fc09"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2026-03-04",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_8124f39d-43fe-440e-923b-a463cfd7f636"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET41006_Elec.Keuring_verslag_2026-59b4d90e-6cb3-4e53-a3a2-de2a51653ad6.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2026-03-04"
+        },
+        "naam": "MET41006_Elec.Keuring_verslag_2026",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_8124f39d-43fe-440e-923b-a463cfd7f636-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_8124f39d-43fe-440e-923b-a463cfd7f636",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "8124f39d-43fe-440e-923b-a463cfd7f636-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_8124f39d-43fe-440e-923b-a463cfd7f636"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2024-10-08",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_436448d7-a989-48f1-b2fd-57ce44e70dd0"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET41001_Elec.Keuring_verslag_2024.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2024-10-08"
+        },
+        "naam": "MET41001_Elec.Keuring_verslag_2024",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_436448d7-a989-48f1-b2fd-57ce44e70dd0-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_436448d7-a989-48f1-b2fd-57ce44e70dd0",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "436448d7-a989-48f1-b2fd-57ce44e70dd0-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_436448d7-a989-48f1-b2fd-57ce44e70dd0"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2026-03-04",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_fd771b08-a3bb-4bcd-b140-d918beb9bd8d"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET32007_Elec.Keuring_verslag_2026-ed44aae9-1b3a-4e79-b55c-09c3c0a3a455.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2026-03-04"
+        },
+        "naam": "MET32007_Elec.Keuring_verslag_2026",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_fd771b08-a3bb-4bcd-b140-d918beb9bd8d-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_fd771b08-a3bb-4bcd-b140-d918beb9bd8d",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "fd771b08-a3bb-4bcd-b140-d918beb9bd8d-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_fd771b08-a3bb-4bcd-b140-d918beb9bd8d"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2024-09-09",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_0cb8e022-ff6e-4b73-ad84-c7a764a7220e"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET12004_Elec.Keuring_verslag_2024.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2024-09-09"
+        },
+        "naam": "MET12004_Elec.Keuring_verslag_2024",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_0cb8e022-ff6e-4b73-ad84-c7a764a7220e-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_0cb8e022-ff6e-4b73-ad84-c7a764a7220e",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "0cb8e022-ff6e-4b73-ad84-c7a764a7220e-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_0cb8e022-ff6e-4b73-ad84-c7a764a7220e"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2022-10-14",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_663dec48-b611-47d4-950c-4c6e03c55f2b"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET21009 Rotselaar Keuringsrapport elektrische installatie 14.10.2022.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2022-10-14"
+        },
+        "naam": "MET21009_Elec.Keuring_verslag_2022",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_663dec48-b611-47d4-950c-4c6e03c55f2b-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_663dec48-b611-47d4-950c-4c6e03c55f2b",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "663dec48-b611-47d4-950c-4c6e03c55f2b-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_663dec48-b611-47d4-950c-4c6e03c55f2b"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2026-03-04",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_c3cf9ef2-f274-4e8a-9c62-0e377064dd17"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET41003_Elec.Keuring_verslag_2026-d0df1882-22a1-4b0b-86bc-6f8381de9ce2.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2026-03-04"
+        },
+        "naam": "MET41003_Elec.Keuring_verslag_2026",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_c3cf9ef2-f274-4e8a-9c62-0e377064dd17-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_c3cf9ef2-f274-4e8a-9c62-0e377064dd17",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "c3cf9ef2-f274-4e8a-9c62-0e377064dd17-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_c3cf9ef2-f274-4e8a-9c62-0e377064dd17"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2024-09-24",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_9e40a5e3-0754-41db-afab-87de09436bb8"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET72006_Elec.Keuring_verslag_2024.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2024-09-24"
+        },
+        "naam": "MET72006_Elec.Keuring_verslag_2024",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_9e40a5e3-0754-41db-afab-87de09436bb8-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_9e40a5e3-0754-41db-afab-87de09436bb8",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "9e40a5e3-0754-41db-afab-87de09436bb8-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_9e40a5e3-0754-41db-afab-87de09436bb8"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2024-09-19",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_c736ed39-777e-4551-ac55-ac7ffff94b40"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET31005_Elec.Keuring_verslag_2024.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2024-09-19"
+        },
+        "naam": "MET31005_Elec.Keuring_verslag_2024",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_c736ed39-777e-4551-ac55-ac7ffff94b40-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_c736ed39-777e-4551-ac55-ac7ffff94b40",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "c736ed39-777e-4551-ac55-ac7ffff94b40-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_c736ed39-777e-4551-ac55-ac7ffff94b40"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2024-09-19",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_93bbeb11-b7f6-4e3a-a0e1-4f378da9d1ee"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET31009_Elec.Keuring_verslag_2024.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2024-09-19"
+        },
+        "naam": "MET31009_Elec.Keuring_verslag_2024",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_93bbeb11-b7f6-4e3a-a0e1-4f378da9d1ee-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_93bbeb11-b7f6-4e3a-a0e1-4f378da9d1ee",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "93bbeb11-b7f6-4e3a-a0e1-4f378da9d1ee-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_93bbeb11-b7f6-4e3a-a0e1-4f378da9d1ee"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2023-07-12",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_fad073b9-20a4-4260-918c-61846eb8a6f3"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET21011-Pepingen_Elec.Keuring_verslag_11072023.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2023-07-12"
+        },
+        "naam": "MET21011_Elec.Keuring_verslag_2023",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_fad073b9-20a4-4260-918c-61846eb8a6f3-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_fad073b9-20a4-4260-918c-61846eb8a6f3",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "fad073b9-20a4-4260-918c-61846eb8a6f3-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_fad073b9-20a4-4260-918c-61846eb8a6f3"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2024-09-09",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_fb02716e-dcb0-4afe-88b7-67e576cad390"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET32002_Elec.Keuring_verslag_2024.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2024-09-09"
+        },
+        "naam": "MET32002_Elec.Keuring_verslag_2024",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_fb02716e-dcb0-4afe-88b7-67e576cad390-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_fb02716e-dcb0-4afe-88b7-67e576cad390",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "fb02716e-dcb0-4afe-88b7-67e576cad390-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_fb02716e-dcb0-4afe-88b7-67e576cad390"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2024-09-13",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_f307e9bc-4fe6-4f12-97c4-85ec160e0c5b"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET72003_Elec.Keuring_verslag_2024.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2024-09-13"
+        },
+        "naam": "MET72003_Elec.Keuring_verslag_2024",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_f307e9bc-4fe6-4f12-97c4-85ec160e0c5b-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_f307e9bc-4fe6-4f12-97c4-85ec160e0c5b",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "f307e9bc-4fe6-4f12-97c4-85ec160e0c5b-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_f307e9bc-4fe6-4f12-97c4-85ec160e0c5b"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2024-09-24",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_897f2b31-e789-4aae-a703-483bdab04adf"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET71009_Elec.Keuring_verslag_2024.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2024-09-24"
+        },
+        "naam": "MET71009_Elec.Keuring_verslag_2024",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_897f2b31-e789-4aae-a703-483bdab04adf-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_897f2b31-e789-4aae-a703-483bdab04adf",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "897f2b31-e789-4aae-a703-483bdab04adf-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_897f2b31-e789-4aae-a703-483bdab04adf"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2026-03-09",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_14f2c223-863d-4099-a02f-ed29cd5a8d6a"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET11004_Elec.Keuring_verslag_2026-0d97e3d2-3236-44af-9e52-a25ecd7ab841.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2026-03-09"
+        },
+        "naam": "MET11004_Elec.Keuring_verslag_2026",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_14f2c223-863d-4099-a02f-ed29cd5a8d6a-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_14f2c223-863d-4099-a02f-ed29cd5a8d6a",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "14f2c223-863d-4099-a02f-ed29cd5a8d6a-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_14f2c223-863d-4099-a02f-ed29cd5a8d6a"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2024-09-16",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_b803a335-9c6a-4362-b371-0d41c602218a"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET21002_Elec.Keuring_verslag_2024.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2024-09-16"
+        },
+        "naam": "MET21002_Elec.Keuring_verslag_2024",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_b803a335-9c6a-4362-b371-0d41c602218a-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_b803a335-9c6a-4362-b371-0d41c602218a",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "b803a335-9c6a-4362-b371-0d41c602218a-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_b803a335-9c6a-4362-b371-0d41c602218a"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2026-03-06",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_7caa7b3e-87bb-41c5-b255-a8a206830f4c"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET42004_Elec.Keuring_verslag_2026-2927316b-1c11-42ef-9711-e9036b6e0222.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2026-03-06"
+        },
+        "naam": "MET42004_Elec.Keuring_verslag_2026",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_7caa7b3e-87bb-41c5-b255-a8a206830f4c-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_7caa7b3e-87bb-41c5-b255-a8a206830f4c",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "7caa7b3e-87bb-41c5-b255-a8a206830f4c-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_7caa7b3e-87bb-41c5-b255-a8a206830f4c"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2024-09-09",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_6582409f-b5f1-41b5-b247-17863b517c0d"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET72001_Elec.Keuring_verslag_2024.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2024-09-09"
+        },
+        "naam": "MET72001_Elec.Keuring_verslag_2024",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_6582409f-b5f1-41b5-b247-17863b517c0d-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_6582409f-b5f1-41b5-b247-17863b517c0d",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "6582409f-b5f1-41b5-b247-17863b517c0d-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_6582409f-b5f1-41b5-b247-17863b517c0d"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2026-03-04",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_f2e6a066-ac87-4397-b88d-6051656adb41"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET31007_Elec.Keuring_verslag_2026-c4d31621-3e18-4ddb-ac63-bafc0e2344b3.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2026-03-04"
+        },
+        "naam": "MET31007_Elec.Keuring_verslag_2026",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_f2e6a066-ac87-4397-b88d-6051656adb41-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_f2e6a066-ac87-4397-b88d-6051656adb41",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "f2e6a066-ac87-4397-b88d-6051656adb41-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_f2e6a066-ac87-4397-b88d-6051656adb41"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2023-07-12",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_d8d3a627-eba3-4b76-a621-c35d4b50b103"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET12009_Elec.Keuring_verslag_2023.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2023-07-12"
+        },
+        "naam": "MET12009_Elec.Keuring_verslag_2023",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_d8d3a627-eba3-4b76-a621-c35d4b50b103-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_d8d3a627-eba3-4b76-a621-c35d4b50b103",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "d8d3a627-eba3-4b76-a621-c35d4b50b103-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_d8d3a627-eba3-4b76-a621-c35d4b50b103"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2024-09-09",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_7b1fa957-f65c-405e-ad3d-aac7ad76f6f7"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET12005_Elec.Keuring_verslag_2024.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2024-09-09"
+        },
+        "naam": "MET12005_Elec.Keuring_verslag_2024",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_7b1fa957-f65c-405e-ad3d-aac7ad76f6f7-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_7b1fa957-f65c-405e-ad3d-aac7ad76f6f7",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "7b1fa957-f65c-405e-ad3d-aac7ad76f6f7-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_7b1fa957-f65c-405e-ad3d-aac7ad76f6f7"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2024-09-19",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_59794401-7056-4977-bf01-64cbb3cebd70"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET32001_Elec.Keuring_verslag_2024.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2024-09-19"
+        },
+        "naam": "MET32001_Elec.Keuring_verslag_2024",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_59794401-7056-4977-bf01-64cbb3cebd70-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_59794401-7056-4977-bf01-64cbb3cebd70",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "59794401-7056-4977-bf01-64cbb3cebd70-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_59794401-7056-4977-bf01-64cbb3cebd70"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2024-10-08",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_7a31c293-9aa5-42d1-af5a-546230436aa1"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET11009_Elec.Keuring_verslag_2024.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2024-10-08"
+        },
+        "naam": "MET11009_Elec.Keuring_verslag_2024",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_7a31c293-9aa5-42d1-af5a-546230436aa1-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_7a31c293-9aa5-42d1-af5a-546230436aa1",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "7a31c293-9aa5-42d1-af5a-546230436aa1-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_7a31c293-9aa5-42d1-af5a-546230436aa1"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2023-11-21",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_d5724483-27f0-437e-8a06-079b6d7932dc"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET72008_Elec.Keuring_verslag_2023.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2023-11-21"
+        },
+        "naam": "MET72008_Elec.Keuring_verslag_2023",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_d5724483-27f0-437e-8a06-079b6d7932dc-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_d5724483-27f0-437e-8a06-079b6d7932dc",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "d5724483-27f0-437e-8a06-079b6d7932dc-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_d5724483-27f0-437e-8a06-079b6d7932dc"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2026-01-26",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_3987aade-1bbd-4823-9f4f-d173d639f914"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET31014_Elec.Keuring_verslag_2026-5ffc631c-f2e4-4513-acf0-863dbc438cda.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2026-01-26"
+        },
+        "naam": "MET31014_Elec.Keuring_verslag_2026",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_3987aade-1bbd-4823-9f4f-d173d639f914-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_3987aade-1bbd-4823-9f4f-d173d639f914",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "3987aade-1bbd-4823-9f4f-d173d639f914-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_3987aade-1bbd-4823-9f4f-d173d639f914"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2023-07-12",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_e2cb86c3-06f8-4c84-822f-c92212f81905"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET12008_Elec.Keuring_verslag_2023.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2023-07-12"
+        },
+        "naam": "MET12008_Elec.Keuring_verslag_2023",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_e2cb86c3-06f8-4c84-822f-c92212f81905-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_e2cb86c3-06f8-4c84-822f-c92212f81905",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "e2cb86c3-06f8-4c84-822f-c92212f81905-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_e2cb86c3-06f8-4c84-822f-c92212f81905"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2023-07-12",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_234b05b2-192e-47da-803a-0954875a7ec4"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET41015-Deinze_Elec.Keuring_verslag_10072023.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2023-07-12"
+        },
+        "naam": "MET41015_Elec.Keuring_verslag_2023",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_234b05b2-192e-47da-803a-0954875a7ec4-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_234b05b2-192e-47da-803a-0954875a7ec4",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "234b05b2-192e-47da-803a-0954875a7ec4-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_234b05b2-192e-47da-803a-0954875a7ec4"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2026-03-09",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_25544145-7f03-4413-8e90-9c14629c582c"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET12002_Elec.Keuring_verslag_2026-d078cc0a-4d5f-4376-8a4f-4fc1afbed2cd.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2026-03-09"
+        },
+        "naam": "MET12002_Elec.Keuring_verslag_2026",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_25544145-7f03-4413-8e90-9c14629c582c-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_25544145-7f03-4413-8e90-9c14629c582c",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "25544145-7f03-4413-8e90-9c14629c582c-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_25544145-7f03-4413-8e90-9c14629c582c"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2026-03-04",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_37a4527b-b611-4c57-86ea-01a39343d780"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET32008_Elec.Keuring_verslag_2026-0ffd9be4-56d9-43c8-981b-6d5a93b09121.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2026-03-04"
+        },
+        "naam": "MET32008_Elec.Keuring_verslag_2026",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_37a4527b-b611-4c57-86ea-01a39343d780-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_37a4527b-b611-4c57-86ea-01a39343d780",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "37a4527b-b611-4c57-86ea-01a39343d780-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_37a4527b-b611-4c57-86ea-01a39343d780"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    },
+    {
+        "keuringsdatum": "2023-07-12",
+        "toestand": "in-gebruik",
+        "assetId": {
+            "identificator": "keuring_van_88f9cae1-cf7c-435d-b90c-6ae187684a25"
+        },
+        "bijlage": {
+            "bestandsnaam": "MET41014-Beveren_Elec.Keuring_verslag_12072023.pdf",
+            "mimeType": "application-pdf",
+            "opmaakdatum": "2023-07-12"
+        },
+        "naam": "MET41014_Elec.Keuring_verslag_2023",
+        "resultaat": "conform",
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+    },
+    {
+        "bron": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#Laagspanningsbord"
+        },
+        "doel": {
+            "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#ElektrischeKeuring"
+        },
+        "assetId": {
+            "identificator": "HeeftKeuring_-_88f9cae1-cf7c-435d-b90c-6ae187684a25-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk_-_keuring_van_88f9cae1-cf7c-435d-b90c-6ae187684a25",
+            "toegekendDoor": "OTLMOW"
+        },
+        "bronAssetId": {
+            "identificator": "88f9cae1-cf7c-435d-b90c-6ae187684a25-b25kZXJkZWVsI0xhYWdzcGFubmluZ3Nib3Jk"
+        },
+        "doelAssetId": {
+            "identificator": "keuring_van_88f9cae1-cf7c-435d-b90c-6ae187684a25"
+        },
+        "typeURI": "https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftKeuring"
+    }
+]
