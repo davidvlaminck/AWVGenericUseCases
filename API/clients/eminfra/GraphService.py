@@ -1,6 +1,7 @@
 import json
 
 from API.clients.eminfra.EMInfraDomain import Graph, AssetDTO
+from API.constants.http import HTTP_CREATED
 
 
 class GraphService:
@@ -58,11 +59,13 @@ class GraphService:
         }
         uri = "core/api/assets/graph"
         response = self.requester.post(url=uri, data=json.dumps(request_body))
-        if response.status_code != 201:
+        if response.status_code != HTTP_CREATED:
             raise ProcessLookupError(response.content.decode("utf-8"))
         return Graph.from_dict(response.json())
 
-    def get_graph(self, asset: AssetDTO, depth: int = 1, relatietypes: list | None = None, actief: bool = True) -> Graph:
+    def get_graph(
+        self, asset: AssetDTO, depth: int = 1, relatietypes: list | None = None, actief: bool = True
+    ) -> Graph:
         """
         Generate the graph, starting from an asset, searching a certain depth and for some relatieTypes
 

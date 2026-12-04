@@ -12,6 +12,9 @@ from API.clients.eminfra.EMInfraDomain import (
 )
 from utils.date_helpers import validate_dates, format_datetime
 from utils.query_dto_helpers import add_expression
+from API.constants.http import HTTP_OK, HTTP_ACCEPTED
+
+logger = logging.getLogger(__name__)
 
 
 class PostitService:
@@ -50,7 +53,6 @@ class PostitService:
             if query_dto.from_ >= dto_list_total:
                 break
 
-
     def get_postit(self, asset_uuid: str, postit_uuid: str) -> PostitDTO | None:
         """
         Search one postit of an asset.
@@ -64,8 +66,8 @@ class PostitService:
         url = f"core/api/assets/{asset_uuid}/postits/{postit_uuid}"
 
         response = self.requester.get(url)
-        if response.status_code != 200:
-            logging.error(response)
+        if response.status_code != HTTP_OK:
+            logger.error(response)
             raise ProcessLookupError(response.content.decode("utf-8"))
         return PostitDTO.from_dict(response.json())
 
@@ -88,8 +90,8 @@ class PostitService:
 
         url = f"core/api/assets/{asset_uuid}/postits"
         response = self.requester.post(url, json=json_body)
-        if response.status_code != 202:
-            logging.error(response)
+        if response.status_code != HTTP_ACCEPTED:
+            logger.error(response)
             raise ProcessLookupError(response.content.decode("utf-8"))
         return response.json()
 
@@ -139,8 +141,8 @@ class PostitService:
 
         url = f"core/api/assets/{asset_uuid}/postits/{postit_uuid}"
         response = self.requester.put(url, json=json_body)
-        if response.status_code != 202:
-            logging.error(response)
+        if response.status_code != HTTP_ACCEPTED:
+            logger.error(response)
             raise ProcessLookupError(response.content.decode("utf-8"))
         return response.json()
 
@@ -156,7 +158,7 @@ class PostitService:
 
         url = f"core/api/assets/{asset_uuid}/postits/ops/remove"
         response = self.requester.put(url, json=json_body)
-        if response.status_code != 202:
-            logging.error(response)
+        if response.status_code != HTTP_ACCEPTED:
+            logger.error(response)
             raise ProcessLookupError(response.content.decode("utf-8"))
         return response

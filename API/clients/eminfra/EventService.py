@@ -13,10 +13,12 @@ from API.clients.eminfra.EMInfraDomain import (
     TermDTO,
     OperatorEnum,
     LogicalOpEnum,
-    AssetDTO,
 )
 from utils.date_helpers import format_datetime
 from utils.query_dto_helpers import EventSearchCriteria
+
+
+MSG_EVENT_ONE_PARAM_REQUIRED = "At least one parameter must be provided."
 
 
 class EventService:
@@ -152,7 +154,7 @@ class EventService:
                 criteria.event_context,
             )
         ):
-            raise ValueError("At least one parameter must be provided.")
+            raise ValueError(MSG_EVENT_ONE_PARAM_REQUIRED)
 
         query_dto = QueryDTO(
             size=100, from_=0, pagingMode=PagingModeEnum.OFFSET, selection=SelectionDTO(expressions=[])

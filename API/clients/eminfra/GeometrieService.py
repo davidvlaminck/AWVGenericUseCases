@@ -9,6 +9,12 @@ from API.clients.eminfra.EMInfraDomain import (
     AssetDTO,
 )
 from API.clients.eminfra.wkt_validator import is_valid_wkt
+from API.constants.http import HTTP_OK, HTTP_ACCEPTED
+
+logger = logging.getLogger(__name__)
+
+
+MSG_WKT_INVALID = "WKT Geometry is invalid: %s."
 
 
 class GeometrieService:
@@ -26,8 +32,8 @@ class GeometrieService:
         :rtype:
         """
         response = self.requester.get(url=f"core/api/assets/{asset_uuid}/kenmerken/{self.GEOMETRIE_UUID}")
-        if response.status_code != 200:
-            logging.error(response)
+        if response.status_code != HTTP_OK:
+            logger.error(response)
             raise ProcessLookupError(response.content.decode("utf-8"))
         return GeometrieKenmerk.from_dict(response.json())
 
@@ -56,8 +62,8 @@ class GeometrieService:
         response = self.requester.delete(
             url=f"core/api/assets/{asset_uuid}/kenmerken/{self.GEOMETRIE_UUID}/logs/{log_id}"
         )
-        if response.status_code != 202:
-            logging.error(response)
+        if response.status_code != HTTP_ACCEPTED:
+            logger.error(response)
             raise ProcessLookupError(response.content.decode("utf-8"))
 
     def delete_geometrie(self, asset: AssetDTO, log_id: str) -> None:
@@ -92,7 +98,7 @@ class GeometrieService:
         :return: None
         """
         if not is_valid_wkt(wkt_string=wkt_geometry):
-            raise ValueError(f"WKT Geometry is invalid: {wkt_geometry}.")
+            raise ValueError(MSG_WKT_INVALID % wkt_geometry)
         json_body = {
             "wkt": f"{wkt_geometry}",
             "niveau": f"{geometry_log.value}",
@@ -102,8 +108,8 @@ class GeometrieService:
         response = self.requester.post(
             url=f"core/api/assets/{asset_uuid}/kenmerken/{self.GEOMETRIE_UUID}/logs", data=json.dumps(json_body)
         )
-        if response.status_code != 202:
-            logging.error(response)
+        if response.status_code != HTTP_ACCEPTED:
+            logger.error(response)
             raise ProcessLookupError(response.content.decode("utf-8"))
 
     def add_geometrie(

@@ -5,6 +5,9 @@ from pathlib import Path
 from API.auth.enums import AuthType, Environment
 from API.clients.locatieservices2_domain import WegsegmentPuntLocatie
 from API.auth.factory import RequesterFactory
+from API.constants.http import HTTP_OK
+
+logger = logging.getLogger(__name__)
 
 
 class Locatieservices2Client:
@@ -31,8 +34,8 @@ class Locatieservices2Client:
 
     def zoek_puntlocatie_via_xy(self, x: float, y: float, zoekafstand: int = 50) -> WegsegmentPuntLocatie:
         response = self.requester.get(url=f"rest/puntlocatie/via/xy?/zoekafstand={zoekafstand}&x={x}&y={y}")
-        if response.status_code != 200:
-            logging.error(response)
+        if response.status_code != HTTP_OK:
+            logger.error(response)
             raise ProcessLookupError(response.content.decode("utf-8"))
 
         return WegsegmentPuntLocatie.from_dict(response.json())
@@ -43,8 +46,8 @@ class Locatieservices2Client:
         response = self.requester.get(
             url=f"rest/puntlocatie/op/weg/{ident8}/via/opschrift?opschrift={opschrift}&afstand={afstand}"
         )
-        if response.status_code != 200:
-            logging.error(response)
+        if response.status_code != HTTP_OK:
+            logger.error(response)
             raise ProcessLookupError(response.content.decode("utf-8"))
 
         return WegsegmentPuntLocatie.from_dict(response.json())

@@ -18,6 +18,12 @@ from API.clients.eminfra.EMInfraDomain import (
 )
 from API.clients.eminfra.Generic import get_kenmerktype_and_relatietype_id
 from API.clients.eminfra.BeheerobjectService import BeheerobjectService
+from API.constants.http import HTTP_ACCEPTED
+
+
+MSG_PARENT_TYPE_MISSING = 'Could not retrieve property "_type" from parent Asset.'
+
+MSG_UNEXPECTED_PARENT_TYPE = "Unexpected parent_asset_type: %s"
 
 
 class AssetService:
@@ -66,7 +72,7 @@ class AssetService:
         if commentaar:
             json_body["commentaar"] = commentaar
         response = self.requester.put(url=f"core/api/assets/{asset.uuid}", json=json_body)
-        if response.status_code != 202:
+        if response.status_code != HTTP_ACCEPTED:
             raise ProcessLookupError(response.content.decode("utf-8"))
         return response.json()
 
@@ -300,7 +306,7 @@ class AssetService:
         elif _parent_type == "beheerobject":
             parent_asset = BeheerobjectService.get_beheerobject(self, beheerobject_uuid=parent_uuid)
         else:
-            raise ValueError('Could not retrieve property "_type" from parent Asset.')
+            raise ValueError(MSG_PARENT_TYPE_MISSING)
 
         if not recursive:
             # Only return the immediate parent
@@ -354,7 +360,7 @@ class AssetService:
         url = f"core/api/assets/{asset_uuid}/kenmerken/{kenmerktype_id}/assets-via/{relatietype_id}/nieuw"
         request_body = {"naam": naam, "typeUuid": assettype.uuid}
         response = self.requester.post(url=url, json=request_body)
-        if response.status_code != 202:
+        if response.status_code != HTTP_ACCEPTED:
             raise ProcessLookupError(response.content.decode("utf-8"))
         return response.json()
 
@@ -406,12 +412,12 @@ class AssetService:
         elif parent_assettype.value == "beheerobject":
             prefix = "beheerobjecten"
         else:
-            raise ValueError(f"Unexpected parent_asset_type: {parent_assettype.value}")
+            raise ValueError(MSG_UNEXPECTED_PARENT_TYPE % parent_assettype.value)
 
         url = f"core/api/{prefix}/{parent_asset_uuid}/assets"
 
         response = self.requester.post(url, json=json_body)
-        if response.status_code != 202:
+        if response.status_code != HTTP_ACCEPTED:
             raise ProcessLookupError(response.content.decode("utf-8"))
         return response.json()
 

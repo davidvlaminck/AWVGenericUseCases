@@ -3,6 +3,14 @@ import logging
 from pathlib import Path
 from collections.abc import Generator
 from API.clients.eminfra.EMInfraDomain import AssetDocumentDTO, AssetDTO, DocumentCategorieEnum, DocumentDTO
+from API.constants.http import HTTP_ACCEPTED
+
+logger = logging.getLogger(__name__)
+
+
+MSG_LINKS_EMPTY = "The 'links' list is empty."
+
+MSG_FILE_NOT_FOUND = "File not found: %s"
 
 
 class DocumentService:
@@ -24,7 +32,7 @@ class DocumentService:
 
         file_name = document.naam
         if not document.document["links"]:
-            raise ValueError("The 'links' list is empty.")
+            raise ValueError(MSG_LINKS_EMPTY)
         doc_link = document.document["links"][0]["href"].split("/eminfra/")[1]
         json_str = self.requester.get(doc_link).content.decode("utf-8")
         json_response = json.loads(json_str)
@@ -33,8 +41,8 @@ class DocumentService:
         )[1]
         file = self.requester.get(doc_download_link)
 
-        with open(f"{directory}/{file_name}", "wb") as f:
-            logging.info(f"Writing file {file_name} to temp location: {directory}.")
+        with (directory / file_name).open("wb") as f:
+            logger.info("Writing file %s to temp location: %s.", file_name, directory)
             f.write(file.content)
             return directory / file_name
 
@@ -50,7 +58,7 @@ class DocumentService:
         :rtype: DocumentDTO
         """
         url = "dms/api/documenten"
-        with open(file_path, "rb") as f:
+        with file_path.open("rb") as f:
             files = [("file", (file_path.name, f))]
             response = self.requester.post(url, files=files)
 
@@ -80,7 +88,7 @@ class DocumentService:
         :rtype: int
         """
         if not file_path.exists():
-            raise FileNotFoundError(f"File not found: {file_path}")
+            raise FileNotFoundError(MSG_FILE_NOT_FOUND % file_path)
 
         document = self._create_document(file_path=file_path)
         response = self._bulk_create(
@@ -167,6 +175,6 @@ class DocumentService:
         url = f"core/api/assets/{asset_uuid}/documenten/ops/delete"
         data = {"name": "delete", "description": None, "async": False, "uuids": [f"{document.uuid}"]}
         response = self.requester.put(url, json=data)
-        if response.status_code != 202:
+        if response.status_code != HTTP_ACCEPTED:
             raise ValueError(response.status_code, response.text)
         return response
