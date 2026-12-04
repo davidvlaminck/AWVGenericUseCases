@@ -4,6 +4,7 @@ from API.clients.eminfra.EMInfraClient import EMInfraClient
 from API.clients.eminfra.EMInfraDomain import QueryDTO, ExpansionsDTO, PagingModeEnum, SelectionDTO, ExpressionDTO, TermDTO, \
     OperatorEnum, LogicalOpEnum
 from API.auth.enums import AuthType, Environment
+from utils.query_dto_helpers import BestekkoppelingSpec
 
 
 if __name__ == '__main__':
@@ -38,9 +39,14 @@ if __name__ == '__main__':
             print(f'Asset {counter + 1} is not a lgc type, skipped')
             continue
 
-        eminfra_client.replace_bestekkoppeling(asset_uuid=asset.uuid, eDelta_dossiernummer_old=oud_eDelta_dossiernummer,
-                                               eDelta_dossiernummer_new=nieuw_eDelta_dossiernummer,
-                                               start_datetime=datetime(2025, 4, 1))
+        eminfra_client.replace_bestekkoppeling(
+            asset_uuid=asset.uuid,
+            spec=BestekkoppelingSpec(
+                eDelta_dossiernummer_old=oud_eDelta_dossiernummer,
+                eDelta_dossiernummer_new=nieuw_eDelta_dossiernummer,
+                start_datetime=datetime(2025, 4, 1),
+            ),
+        )
 
 
 

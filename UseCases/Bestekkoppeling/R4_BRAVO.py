@@ -8,6 +8,7 @@ from pathlib import Path
 from API.clients.eminfra.EMInfraClient import EMInfraClient
 from API.auth.enums import AuthType, Environment
 from UseCases.utils import load_settings_path
+from utils.query_dto_helpers import BestekkoppelingSpec
 
 start_datetime = datetime(2025, 1, 1)
 eDelta_dossiernummer_new = 'INTERN-5904'
@@ -49,6 +50,12 @@ for filepath in xlsx_files:
             eminfra_client.end_bestekkoppeling(asset_uuid=asset_uuid, bestek_ref_uuid=bestek_ref_uuid, end_datetime=start_datetime)
 
         # add_bestekkoppeling
-        eminfra_client.add_bestekkoppeling(asset_uuid=asset_uuid, eDelta_dossiernummer=eDelta_dossiernummer_new, start_datetime=start_datetime)
+        eminfra_client.add_bestekkoppeling(
+            asset_uuid=asset_uuid,
+            spec=BestekkoppelingSpec(
+                eDelta_dossiernummer=eDelta_dossiernummer_new,
+                start_datetime=start_datetime,
+            ),
+        )
 
     print("\tEnd updating bestekkoppelingen")

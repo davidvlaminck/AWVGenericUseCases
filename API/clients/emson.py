@@ -56,6 +56,7 @@ class EMSONClient:
     def get_resource_by_cursor(
         self,
         resource: str,
+        *,
         cursor: Optional[str] = None,
         page_size: int = 100,
         filters: Optional[dict] = None,

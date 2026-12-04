@@ -14,6 +14,7 @@ from pathlib import Path
 from UseCases.Lantis_bypass.LantisDomain import AssetType, RelatieInfo, ParentAssetInfo, AssetInfo, EigenschapInfo
 from UseCases.Lantis_bypass.LantisFunctions import map_relatie, map_status
 from UseCases.utils import create_relatie_if_missing, load_settings_path
+from utils.query_dto_helpers import BestekkoppelingSpec
 
 
 class BypassProcessor:
@@ -1217,8 +1218,13 @@ class BypassProcessor:
                 != eDelta_dossiernummer
                 for bestekkoppeling in huidige_bestekkoppelingen
         ):
-            self.eminfra_client.add_bestekkoppeling(asset_uuid=asset_uuid, eDelta_dossiernummer=eDelta_dossiernummer,
-                                                    start_datetime=start_datetime)
+            self.eminfra_client.add_bestekkoppeling(
+                asset_uuid=asset_uuid,
+                spec=BestekkoppelingSpec(
+                    eDelta_dossiernummer=eDelta_dossiernummer,
+                    start_datetime=start_datetime,
+                ),
+            )
     def update_eigenschap(self, asset: AssetDTO, eigenschapnaam_bestaand: str, eigenschapwaarde_nieuw: str) -> None:
         """
         Updates a property of an asset with a new value.

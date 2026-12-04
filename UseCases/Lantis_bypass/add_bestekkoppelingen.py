@@ -10,6 +10,7 @@ import pandas as pd
 from pathlib import Path
 
 from UseCases.utils import load_settings_path
+from utils.query_dto_helpers import BestekkoppelingSpec
 
 
 def import_data_as_dataframe(filepath: Path, sheet_name: str = None):
@@ -113,8 +114,13 @@ def add_bestekkoppeling_if_missing(asset_uuid: str, eDelta_dossiernummer: str, s
             != eDelta_dossiernummer
             for bestekkoppeling in huidige_bestekkoppelingen
     ):
-        eminfra_client.add_bestekkoppeling(asset_uuid=asset_uuid, eDelta_dossiernummer=eDelta_dossiernummer,
-                                           start_datetime=datetime(2024, 9, 1))
+        eminfra_client.add_bestekkoppeling(
+            asset_uuid=asset_uuid,
+            spec=BestekkoppelingSpec(
+                eDelta_dossiernummer=eDelta_dossiernummer,
+                start_datetime=datetime(2024, 9, 1),
+            ),
+        )
 
 
 def zoek_gemigreerde_asset(bron_uuid: str) -> AssetDTO | None:

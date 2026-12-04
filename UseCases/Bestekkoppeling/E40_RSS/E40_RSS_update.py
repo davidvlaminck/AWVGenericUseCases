@@ -7,6 +7,7 @@ from UseCases.utils import load_settings_path
 from utils.date_helpers import format_datetime
 from API.clients.eminfra.EMInfraClient import EMInfraClient
 from API.auth.enums import AuthType, Environment
+from utils.query_dto_helpers import BestekkoppelingSpec
 
 ENVIRONMENT = Environment.PRD
 BESTANDSNAAM = f'export-selectielijst_20260526_clipped.xlsx'
@@ -67,9 +68,11 @@ if __name__ == '__main__':
                           f'en een nieuwe bestekkoppeling gaat in vanaf datum: {DATUM_TRANSITIE}.')
             result_dict = eminfra_client.bestek_service.replace_bestekkoppeling_by_uuid(
                 asset_uuid=asset.uuid,
-                eDelta_besteknummer_old=BESTEKNUMMER_OLD,
-                eDelta_besteknummer_new=BESTEKNUMMER_NEW,
-                start_datetime=DATUM_TRANSITIE
+                spec=BestekkoppelingSpec(
+                    eDelta_besteknummer_old=BESTEKNUMMER_OLD,
+                    eDelta_besteknummer_new=BESTEKNUMMER_NEW,
+                    start_datetime=DATUM_TRANSITIE,
+                ),
             )
         else:
             logging.critical(f'Bestekkoppeling "{BESTEKNUMMER_OLD}" bestaat niet.'
