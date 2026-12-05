@@ -16,7 +16,8 @@ from API.clients.eminfra.EMInfraDomain import (
     BestekKoppelingStatusEnum,
     AssetDTO,
 )
-from utils.date_helpers import validate_dates, format_datetime
+from API.clients.eminfra.date_helpers import validate_dates, format_datetime
+from API.clients.eminfra.quero_dto_helpers import BestekkoppelingSpec
 from API.constants.http import HTTP_OK, HTTP_ACCEPTED
 
 logger = logging.getLogger(__name__)
@@ -33,7 +34,6 @@ MSG_BESTEK_EXACTLY_ONE = "Exactly one of 'eDelta_besteknummer' or 'eDelta_dossie
 MSG_BESTEK_EXACTLY_ONE_OLD = "Exactly one of 'eDelta_besteknummer_old' or 'eDelta_dossiernummer_old' must be provided."
 
 MSG_BESTEK_EXACTLY_ONE_NEW = "Exactly one of 'eDelta_besteknummer_new' or 'eDelta_dossiernummer_new' must be provided."
-from .query_dto_helpers import BestekkoppelingSpec
 
 
 class BestekService:
@@ -280,7 +280,9 @@ class BestekService:
         :type spec: BestekkoppelingSpec
         :return: response of the API call, or None when nothing is updated.
         """
-        if (spec.eDelta_besteknummer is None) == (spec.eDelta_dossiernummer is None):  # True if both are None or both are set
+        if (spec.eDelta_besteknummer is None) == (
+            spec.eDelta_dossiernummer is None
+        ):  # True if both are None or both are set
             raise ValueError(MSG_BESTEK_EXACTLY_ONE)
         elif spec.eDelta_besteknummer:
             new_bestekRef = self.get_bestekref(eDelta_besteknummer=spec.eDelta_besteknummer)

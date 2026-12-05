@@ -61,10 +61,9 @@ class EMSONClient:
     def test_connection(self) -> dict[str, Any]:
         return self.requester.get("api/otl/assetrelaties").json()
 
-    def get_resource_by_cursor(
+    def get_resource_by_cursor(# noqa: PLR0917
         self,
         resource: str,
-        *,
         cursor: Optional[str] = None,
         page_size: int = 100,
         filters: Optional[dict] = None,
