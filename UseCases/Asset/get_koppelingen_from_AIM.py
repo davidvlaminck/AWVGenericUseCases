@@ -24,7 +24,7 @@ if __name__ == '__main__':
                                         ]
                              )]))
 
-    generator_assets = eminfra_client.search_assets(query_dto=query_dto)
+    generator_assets = eminfra_client.asset_service.search_assets(query_dto=query_dto)
 
     def to_serializable(bk: BestekKoppeling):
         return json.loads(bk.json())
@@ -33,7 +33,7 @@ if __name__ == '__main__':
     for index, asset in enumerate(generator_assets):
         print(index)
         asset_d = {'asset_uuid': asset.uuid, 'naampad': construct_naampad(asset)}
-        bestekkoppelingen = eminfra_client.get_bestekkoppelingen_by_asset_uuid(asset_uuid=asset.uuid)
+        bestekkoppelingen = eminfra_client.bestek_service.get_bestekkoppeling_by_uuid(asset_uuid=asset.uuid)
         asset_d['bestekkoppelingen'] = [to_serializable(bk) for bk in bestekkoppelingen]
         solution_list.append(asset_d)
 

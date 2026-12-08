@@ -5,7 +5,7 @@ import re
 
 from API.clients.eminfra.EMInfraDomain import OperatorEnum, BoomstructuurAssetTypeEnum, \
     AssetDTOToestand, QueryDTO, PagingModeEnum, ExpansionsDTO, SelectionDTO, TermDTO, ExpressionDTO, LogicalOpEnum, \
-    AssetDTO, EigenschapValueUpdateDTO, RelatieEnum
+    AssetDTO, EigenschapValueUpdateDTO, RelatieEnum, BestekCategorieEnum
 from API.clients.eminfra.EMInfraClient import EMInfraClient
 from API.auth.enums import AuthType, Environment
 import pandas as pd
@@ -14,7 +14,7 @@ from pathlib import Path
 from UseCases.Lantis_bypass.LantisDomain import AssetType, RelatieInfo, ParentAssetInfo, AssetInfo, EigenschapInfo
 from UseCases.Lantis_bypass.LantisFunctions import map_relatie, map_status
 from UseCases.utils import create_relatie_if_missing, load_settings_path
-from utils.query_dto_helpers import BestekkoppelingSpec
+from API.clients.eminfra.query_dto_helpers import BestekkoppelingSpec
 
 
 class BypassProcessor:
@@ -954,7 +954,7 @@ class BypassProcessor:
                 ExpressionDTO(terms=[TermDTO(property='naam', operator=OperatorEnum.EQ, value=f'{asset_naam}')],
                               logicalOp=LogicalOpEnum.AND)
             ]))
-        assets_list = list(self.eminfra_client.search_assets(query_dto=query_dto))
+        assets_list = list(self.eminfra_client.asset_service.search_assets(query_dto=query_dto))
 
         nbr_assets = len(assets_list)
         if nbr_assets > 1:
@@ -1206,23 +1206,24 @@ class BypassProcessor:
         :return:
         """
         # check if the eDelta_dossiernummer is valid.
-        bestekref = self.eminfra_client.get_bestekref_by_eDelta_dossiernummer(eDelta_dossiernummer=eDelta_dossiernummer)
+        bestekref = self.eminfra_client.bestek_service.get_bestekref(eDelta_dossiernummer=eDelta_dossiernummer)
         if bestekref is None:
             logging.critical(
                 f'Bestek met eDelta_dossiernumer {eDelta_dossiernummer} werd niet teruggevonden. Omgeving: {self.environment.name}')
 
-        huidige_bestekkoppelingen = self.eminfra_client.get_bestekkoppelingen_by_asset_uuid(asset_uuid=asset_uuid)
+        huidige_bestekkoppelingen = self.eminfra_client.bestek_service.get_bestekkoppeling_by_uuid(asset_uuid=asset_uuid)
         # check if there are currently no bestekkkoppelingen.
         if all(
                 bestekkoppeling.bestekRef.eDeltaDossiernummer
                 != eDelta_dossiernummer
                 for bestekkoppeling in huidige_bestekkoppelingen
         ):
-            self.eminfra_client.add_bestekkoppeling(
+            self.eminfra_client.bestek_service.add_bestekkoppeling_by_uuid(
                 asset_uuid=asset_uuid,
                 spec=BestekkoppelingSpec(
                     eDelta_dossiernummer=eDelta_dossiernummer,
                     start_datetime=start_datetime,
+                    categorie=BestekCategorieEnum.WERKBESTEK,
                 ),
             )
     def update_eigenschap(self, asset: AssetDTO, eigenschapnaam_bestaand: str, eigenschapwaarde_nieuw: str) -> None:

@@ -99,7 +99,7 @@ if __name__ == '__main__':
         query_dto.from_ = 0
         rows.extend([asset.uuid, otl_asset_type.korteUri, construct_naampad(asset), asset.parent.uuid,
                      f'https://apps.mow.vlaanderen.be/eminfra/assets/{asset.uuid}']
-                    for asset in eminfra_client.search_assets(query_dto) if construct_naampad(asset).startswith('DA-'))
+                    for asset in eminfra_client.asset_service.search_assets(query_dto) if construct_naampad(asset).startswith('DA-'))
 
     table = PrettyTable(headers)
     table.add_rows(rows)

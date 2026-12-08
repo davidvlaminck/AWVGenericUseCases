@@ -196,7 +196,7 @@ if __name__ == '__main__':
                                      expressions=[ExpressionDTO(
                                          terms=[TermDTO(property='toezichtGroep', operator=OperatorEnum.EQ,
                                                         value=toezichtgroep_bestaand.uuid)])]))
-            assets = eminfra_client.search_assets(query_dto=query_dto)
+            assets = eminfra_client.asset_service.search_assets(query_dto=query_dto)
             df_assets_lgc = pd.DataFrame(
                 columns=["id", "type", "actief", "toezicht|toezichter", "toezicht|toezichtgroep"])
             for idx, asset in enumerate(assets):
@@ -248,7 +248,7 @@ if __name__ == '__main__':
                                      expressions=[ExpressionDTO(
                                          terms=[TermDTO(property='agent', operator=OperatorEnum.EQ,
                                                         value=agent_bestaand.uuid)])]))
-            assets = eminfra_client.search_assets(query_dto=query_dto)
+            assets = eminfra_client.asset_service.search_assets(query_dto=query_dto)
 
             existing_assets = []
             created_assets = []

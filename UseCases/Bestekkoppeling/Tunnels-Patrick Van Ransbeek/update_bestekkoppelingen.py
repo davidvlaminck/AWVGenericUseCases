@@ -54,13 +54,13 @@ def process_assets(df: pd.DataFrame) -> None:
         update_bestekkoppelingen = False
         logging.debug(f'Processing asset ({idx + 1}/{len(df)}):\nnaampad: {df_row["naampad"]}')
         logging.debug(f'Search by asset_id: {df_row["uuid"]}')
-        asset = eminfra_client.get_asset_by_id(asset_id=df_row["uuid"])
+        asset = eminfra_client.asset_service.get_asset_by_id(asset_id=df_row["uuid"])
 
         if not asset:
             continue
 
         # search all bestekkoppelingen
-        bestekkoppelingen = eminfra_client.get_bestekkoppelingen_by_asset_uuid(asset_uuid=asset.uuid)
+        bestekkoppelingen = eminfra_client.bestek_service.get_bestekkoppeling_by_uuid(asset_uuid=asset.uuid)
 
         # ophalen van de huidige/bestaande/actuele bestekkoppeling op basis van de naam.
         for i in range(1, 4):
@@ -71,11 +71,11 @@ def process_assets(df: pd.DataFrame) -> None:
             bestek_datum = datetime.strptime(df_row[f"bestek{i}_datum"], "%d/%m/%Y %H:%M")
             logging.info(f'Appending bestek: {bestek_naam} with start_date: {bestek_datum}')
 
-            bestekRef_new = eminfra_client.get_bestekref_by_eDelta_dossiernummer(eDelta_dossiernummer=bestek_naam)
+            bestekRef_new = eminfra_client.bestek_service.get_bestekref(eDelta_dossiernummer=bestek_naam)
 
             # Check if the new bestekkoppeling doesn't exist and append at the end of the list, else do nothing
             if not (matching_koppeling := next(
-                    (k for k in bestekkoppelingen if k.bestekRef.uuid == bestekRef_new.uuid),
+                    (k for k in bestekkoppelingen if (k.bestekRef.uuid if isinstance(k.bestekRef, BestekRef) else k.bestekRef.get("uuid")) == bestekRef_new.uuid),
                     None, )):
                 logging.debug(
                     f'Bestekkoppeling "{bestekRef_new.eDeltaBesteknummer}" bestaat nog niet, en wordt aangemaakt')
@@ -99,7 +99,7 @@ def process_assets(df: pd.DataFrame) -> None:
             bestekkoppelingen = sorted(bestekkoppelingen, key=lambda x: x.status.value, reverse=False)
 
             # Update all the bestekkoppelingen for this asset
-            eminfra_client.change_bestekkoppelingen_by_asset_uuid(asset.uuid, bestekkoppelingen)
+            eminfra_client.bestek_service.change_bestekkoppelingen_by_uuid(asset.uuid, bestekkoppelingen)
 
 if __name__ == '__main__':
     logging.basicConfig(filename="logs.log", level=logging.DEBUG, format='%(levelname)s:\t%(asctime)s:\t%(message)s\t', filemode="w")

@@ -56,7 +56,7 @@ if __name__ == '__main__':
 
         # Launch query to get all OTL-assets with toezichter Ruben Henrard en Kristof Smet
         query_assets = build_query_search_assets(toezichter=toezichter)
-        assets = eminfra_client.search_assets(query_dto=query_assets)
+        assets = eminfra_client.asset_service.search_assets(query_dto=query_assets)
 
         logging.info(f'Processing all OTL-assets for which the toezichter is: {toezichter.naam}')
         data = []

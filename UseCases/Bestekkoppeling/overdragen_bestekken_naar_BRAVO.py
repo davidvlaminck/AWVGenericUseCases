@@ -3,9 +3,10 @@ import json
 from datetime import datetime
 
 from API.clients.eminfra.EMInfraClient import EMInfraClient
-from API.clients.eminfra.EMInfraDomain import BestekKoppelingStatusEnum
+from API.clients.eminfra.EMInfraDomain import BestekKoppelingStatusEnum, BestekCategorieEnum
 from API.auth.enums import AuthType, Environment
 from UseCases.utils import load_settings_path
+from API.clients.eminfra.query_dto_helpers import BestekkoppelingSpec
 
 
 def collect_child_assets(asset_uuid, eminfra_client, all_assets=None, all_uuids=None):
@@ -74,7 +75,7 @@ if __name__ == '__main__':
 
 
         for asset in all_assets:
-            bestekkoppelingen = list(eminfra_client.get_bestekkoppelingen_by_asset_uuid(asset_uuid=asset.uuid))
+            bestekkoppelingen = list(eminfra_client.bestek_service.get_bestekkoppeling_by_uuid(asset_uuid=asset.uuid))
             # zoek en beëindig alle actieve bestekkoppelingen
             bestekkoppelingen_actief = [bestekkoppeling for bestekkoppeling in bestekkoppelingen if
                                            bestekkoppeling.status == BestekKoppelingStatusEnum.ACTIEF]
@@ -83,12 +84,15 @@ if __name__ == '__main__':
                 if bestekkoppeling_actief.bestekRef.eDeltaDossiernummer != eDelta_dossiernummer_new: # uitzondering voor BRAVO4, die mag niet gedeactiveerd worden.
                     print(f'Beëindig de actuele actieve bestekkoppeling voor eDeltadossiernummer {bestekkoppeling_actief.bestekRef.eDeltaDossiernummer}, assigned to asset: {asset.uuid}')
                     log_action(beheerobject_asset.naam, asset.uuid, f'beëindig de actuele actieve bestekkoppeling voor eDeltadossiernummer {bestekkoppeling_actief.bestekRef.eDeltaDossiernummer}')
-                    eminfra_client.end_bestekkoppeling(asset_uuid=asset.uuid, bestek_ref_uuid=bestekkoppeling_actief.bestekRef.uuid, end_datetime=start_datetime)
+                    eminfra_client.bestek_service.end_bestekkoppeling_by_uuid(asset_uuid=asset.uuid, bestek_ref_uuid=bestekkoppeling_actief.bestekRef.uuid, end_datetime=start_datetime)
 
             # add_bestekkoppeling
             print(f'Toewijzen van de bestekkoppeling eDeltadossiernummer {eDelta_dossiernummer_new} aan asset: {asset.uuid}')
             log_action(beheerobject_asset.naam, asset.uuid, f'Toewijzen van de bestekkoppeling eDeltadossiernummer {eDelta_dossiernummer_new}')
-            eminfra_client.add_bestekkoppeling(asset_uuid=asset.uuid, eDelta_dossiernummer=eDelta_dossiernummer_new, start_datetime=start_datetime)
+            eminfra_client.bestek_service.add_bestekkoppeling_by_uuid(
+                asset_uuid=asset.uuid, 
+                spec=BestekkoppelingSpec(eDelta_dossiernummer=eDelta_dossiernummer_new, start_datetime=start_datetime, categorie=BestekCategorieEnum.WERKBESTEK)
+            )
 
     # Save log DataFrame at the end
     log_df.to_excel("log.xlsx", index=False)

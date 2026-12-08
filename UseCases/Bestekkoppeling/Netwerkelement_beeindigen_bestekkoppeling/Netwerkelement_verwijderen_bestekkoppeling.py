@@ -7,7 +7,7 @@ from API.clients.eminfra.EMInfraClient import EMInfraClient
 from API.clients.eminfra.EMInfraDomain import BestekCategorieEnum, BestekKoppelingStatusEnum
 from API.auth.enums import AuthType, Environment
 from UseCases.utils import configure_logger, load_settings_path
-from utils.query_dto_helpers import build_query_search_assettype
+from API.clients.eminfra.query_dto_helpers import build_query_search_assettype
 
 ASSETTYPE_UUID_NETWERKELEMENT = 'b6f86b8d-543d-4525-8458-36b498333416'
 SPECIFIC_DATE = datetime(year=2025, month=11, day=21).date()
@@ -21,14 +21,14 @@ if __name__ == '__main__':
 
     logging.info("Get all assets of assettype Netwerkelement.")
     search_query = build_query_search_assettype(assettype_uuid=ASSETTYPE_UUID_NETWERKELEMENT)
-    generator = eminfra_client.search_assets(query_dto=search_query, actief=True)
+    generator = eminfra_client.asset_service.search_assets(query_dto=search_query, actief=True)
 
-    bestekRef_swarco_2020_17 = eminfra_client.get_bestekref_by_eDelta_dossiernummer(eDelta_dossiernummer='VWT/NET/2020/017')
+    bestekRef_swarco_2020_17 = eminfra_client.bestek_service.get_bestekref(eDelta_dossiernummer='VWT/NET/2020/017')
     assets_updated = []
     for counter, asset in enumerate(generator, start=1):
         logging.debug(f'Processing ({counter}) asset: {asset.uuid}; naam: {asset.naam}; assettype: {asset.type.uri}')
 
-        bestekkoppelingen = eminfra_client.get_bestekkoppelingen_by_asset_uuid(asset_uuid=asset.uuid)
+        bestekkoppelingen = eminfra_client.bestek_service.get_bestekkoppeling_by_uuid(asset_uuid=asset.uuid)
         index = None
         matching_bestekkoppeling = None
 
@@ -55,7 +55,7 @@ if __name__ == '__main__':
                     "eminfra_link": f'https://apps.mow.vlaanderen.be/eminfra/assets/{asset.uuid}',
                 })
                 del bestekkoppelingen[index]
-                eminfra_client.change_bestekkoppelingen_by_asset_uuid(asset.uuid, bestekkoppelingen)
+                eminfra_client.bestek_service.change_bestekkoppelingen_by_uuid(asset.uuid, bestekkoppelingen)
 
     with pd.ExcelWriter(OUTPUT_EXCEL_PATH, mode='w', engine='openpyxl') as writer:
         df = pd.DataFrame(assets_updated)

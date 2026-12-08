@@ -52,8 +52,8 @@ if __name__ == '__main__':
     # Loop for each eDelta_dossiernummer
     for eDelta_dossiernummer in eDelta_dossiernummers:
         logging.debug(f'Processing eDelta_dossiernummer: {eDelta_dossiernummer}')
-        bestekRef_old = eminfra_client.get_bestekref_by_eDelta_dossiernummer(eDelta_dossiernummer=eDelta_dossiernummer)
-        bestekRef_new = eminfra_client.get_bestekref_by_eDelta_dossiernummer(eDelta_dossiernummer=eDelta_dossiernummer_new)
+        bestekRef_old = eminfra_client.bestek_service.get_bestekref(eDelta_dossiernummer=eDelta_dossiernummer)
+        bestekRef_new = eminfra_client.bestek_service.get_bestekref(eDelta_dossiernummer=eDelta_dossiernummer_new)
 
         query_dto = QueryDTO(
                 size=100,
@@ -69,7 +69,7 @@ if __name__ == '__main__':
         logging.debug(f"Assets worden opgehaald via de em-infra API met volgende query: {query_dto}")
 
         # search all assets:
-        assets = eminfra_client.search_assets(query_dto=query_dto)
+        assets = eminfra_client.asset_service.search_assets(query_dto=query_dto)
 
         # Loop over the assets
         for asset in iter(assets):
@@ -78,7 +78,7 @@ if __name__ == '__main__':
             # Installatie
             # Door de band genomen zullen alle Legacy-assets tot een installatie behoren en alle OTL-assets niet.
             # Het komt voor dat OTL-assets ook in een boomstructuur zitten.
-            if installatie := eminfra_client.search_parent_asset(
+            if installatie := eminfra_client.asset_service.search_parent_asset(
                 asset_uuid=asset.uuid, recursive=True, return_all_parents=False
             ):
                 installatie_naam = installatie.naam
@@ -90,7 +90,7 @@ if __name__ == '__main__':
             # zoek de toezichter en de toezichtsgroep (Legacy) of de Agent (OTL)
             if 'https://lgc.data.wegenenverkeer.be' in asset.type.uri:
                 logging.debug('Asset (Legacy)')
-                toezichter_kenmerk = eminfra_client.get_kenmerk_toezichter_by_asset_uuid(asset_uuid=asset.uuid)
+                toezichter_kenmerk = eminfra_client.kenmerk_service.get_kenmerk_toezichter_by_asset_uuid(asset_uuid=asset.uuid)
                 if toezichter_kenmerk.toezichter:
                     toezichter_identiteit = eminfra_client.get_identiteit(toezichter_uuid=toezichter_kenmerk.toezichter.get("uuid"))
                     toezichter_naam = f'{toezichter_identiteit.voornaam} {toezichter_identiteit.naam}'
@@ -113,7 +113,7 @@ if __name__ == '__main__':
 
 
             # search all bestekkoppelingen
-            bestekkoppelingen = eminfra_client.get_bestekkoppelingen_by_asset_uuid(asset_uuid=asset.uuid)
+            bestekkoppelingen = eminfra_client.bestek_service.get_bestekkoppeling_by_uuid(asset_uuid=asset.uuid)
 
             # get index of the actual bestekkoppeling
             index = next((i for i, item in enumerate(bestekkoppelingen) if item.bestekRef.uuid == bestekRef_old.uuid), None)
@@ -184,7 +184,7 @@ if __name__ == '__main__':
                 row_list.append(row_data)
 
             # Update all the bestekkoppelingen for this asset
-            # eminfra_client.change_bestekkoppelingen_by_asset_uuid(asset.uuid, bestekkoppelingen)
+            # eminfra_client.bestek_service.change_bestekkoppelingen_by_uuid(asset.uuid, bestekkoppelingen)
 
 
     # create dataframe from a list

@@ -43,7 +43,7 @@ if __name__ == '__main__':
 
     search_query = build_search_query(client=eminfra_client, relatie_richting='in', relatie=RelatieEnum.BEVESTIGING,
                                       assettype_uuid=ASSETTYPE_KAST)
-    generator = eminfra_client.search_assets(query_dto=search_query)
+    generator = eminfra_client.asset_service.search_assets(query_dto=search_query)
 
     counter_ls, counter_lsdeel, counter_vr = 0, 0, 0
     assettypes = []

@@ -33,7 +33,7 @@ if __name__ == '__main__':
         print(f'processing asset:\t\t{asset.uuid}')
 
         # get_bestekkoppelingen_by_asset_uuid
-        bestekkoppelingen = eminfra_client.get_bestekkoppelingen_by_asset_uuid(asset_uuid=asset.uuid)
+        bestekkoppelingen = eminfra_client.bestek_service.get_bestekkoppeling_by_uuid(asset_uuid=asset.uuid)
 
         # delete one record of bestekkoppelingen.
         bestekkoppelingen_update = list(filter(lambda item: item.bestekRef.uuid != asset.bestekuuid, bestekkoppelingen))
@@ -46,4 +46,4 @@ if __name__ == '__main__':
             print(f'\t# bestekkoppelingen intial: {nbr_bestekkoppelingen}')
             print(f'\t# bestekkoppelingen new: {nbr_bestekkoppelingen_update}')
 
-            eminfra_client.change_bestekkoppelingen_by_asset_uuid(asset_uuid=asset.uuid, bestekkoppelingen=bestekkoppelingen_update)
+            eminfra_client.bestek_service.change_bestekkoppelingen_by_uuid(asset_uuid=asset.uuid, bestekkoppelingen=bestekkoppelingen_update)

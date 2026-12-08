@@ -6,8 +6,9 @@ import pandas as pd
 from UseCases.utils import load_settings_path
 from utils.date_helpers import format_datetime
 from API.clients.eminfra.EMInfraClient import EMInfraClient
+from API.clients.eminfra.EMInfraDomain import BestekCategorieEnum
 from API.auth.enums import AuthType, Environment
-from utils.query_dto_helpers import BestekkoppelingSpec
+from API.clients.eminfra.query_dto_helpers import BestekkoppelingSpec
 
 ENVIRONMENT = Environment.PRD
 BESTANDSNAAM = f'export-selectielijst_20260526_clipped.xlsx'
@@ -72,6 +73,7 @@ if __name__ == '__main__':
                     eDelta_besteknummer_old=BESTEKNUMMER_OLD,
                     eDelta_besteknummer_new=BESTEKNUMMER_NEW,
                     start_datetime=DATUM_TRANSITIE,
+                    categorie=BestekCategorieEnum.WERKBESTEK,
                 ),
             )
         else:

@@ -30,17 +30,17 @@ if __name__ == '__main__':
 
     # ophalen van de eigenlijke bestekkoppeling op basis van de naam.
     bestek_naam = 'AWV/VW/2024/1_P4'
-    bestekRef_new = eminfra_client.get_bestekref_by_eDelta_dossiernummer(eDelta_dossiernummer=bestek_naam)
+    bestekRef_new = eminfra_client.bestek_service.get_bestekref(eDelta_dossiernummer=bestek_naam)
     bestek_datum = datetime.now().replace(hour=0, minute=0, second=0, microsecond=0)
     logging.info(f'Appending bestek: {bestek_naam} with start_date: {bestek_datum}')
 
     for idx, df_asset in df_assets.iterrows():
         # Ophalen asset:
-        asset = eminfra_client.get_asset_by_id(assettype_id=df_asset.get("id"))
+        asset = eminfra_client.asset_service.get_asset_by_id(asset_id=df_asset.get("id"))
         logging.debug(f'Processing asset: {asset.uuid}; naam: {asset.naam}; assettype: {asset.type.uri}')
 
         # search all bestekkoppelingen
-        bestekkoppelingen = eminfra_client.get_bestekkoppelingen_by_asset_uuid(asset_uuid=asset.uuid)
+        bestekkoppelingen = eminfra_client.bestek_service.get_bestekkoppeling_by_uuid(asset_uuid=asset.uuid)
 
         # test: zijn er meerdere actieve bestekkoppelingen?
         aantal_actieve_bestekken = len([bk for bk in bestekkoppelingen if bk.status == BestekKoppelingStatusEnum.ACTIEF])
@@ -51,7 +51,7 @@ if __name__ == '__main__':
 
         # Check if the new bestekkoppeling doesn't exist and append at the end of the list, else do nothing
         if not (matching_koppeling := next(
-                (k for k in bestekkoppelingen if k.bestekRef.uuid == bestekRef_new.uuid),
+                (k for k in bestekkoppelingen if (k.bestekRef.uuid if isinstance(k.bestekRef, BestekRef) else k.bestekRef.get("uuid")) == bestekRef_new.uuid),
                 None, )):
             logging.debug(f'Bestekkoppeling "{bestekRef_new.eDeltaBesteknummer}" bestaat nog niet, en wordt aangemaakt')
 
@@ -75,4 +75,4 @@ if __name__ == '__main__':
                           f'status: {matching_koppeling.status.value}')
 
         # Update all the bestekkoppelingen for this asset
-        eminfra_client.change_bestekkoppelingen_by_asset_uuid(asset.uuid, bestekkoppelingen)
+        eminfra_client.bestek_service.change_bestekkoppelingen_by_uuid(asset.uuid, bestekkoppelingen)

@@ -40,7 +40,7 @@ if __name__ == '__main__':
                                             ]
                                  )]))
 
-        generator_assets = eminfra_client.search_assets(query_dto=query_dto)
+        generator_assets = eminfra_client.asset_service.search_assets(query_dto=query_dto)
         generator_assets_list = list(generator_assets)
         print(f'Length of the list: {len(generator_assets_list)}')
 

@@ -58,7 +58,7 @@ if __name__ == '__main__':
                         terms=[TermDTO(property='id', operator=OperatorEnum.EQ, value=f'{df_ls_asset.uuid}')]
                     )]))
 
-        ls_asset = next(eminfra_client.search_assets(query_dto=query_dto))
+        ls_asset = next(eminfra_client.asset_service.search_assets(query_dto=query_dto))
         print(f'Processing: {ls_asset.uuid}')
         # ophalen van de parent-asset in de boomstructuur. Meestal is dit een Kast
         parent_asset = next(eminfra_client.search_parent_asset(asset_uuid=ls_asset.uuid), None)

@@ -9,7 +9,7 @@ from API.clients.eminfra.EMInfraDomain import QueryDTO, BestekCategorieEnum, Bes
 from API.auth.enums import AuthType, Environment
 from UseCases.utils import configure_logger, load_settings_path
 from utils.date_helpers import format_datetime
-from utils.query_dto_helpers import build_query_search_assettype
+from API.clients.eminfra.query_dto_helpers import build_query_search_assettype
 
 ASSETTYPE_UUID_BUS = '18b0702e-dd5c-439b-98b5-dafb23bee29b'  # Beïnvloeding openbaar vervoer
 ASSETTYPE_UUID_KAR = 'f3b7255f-c385-4c0d-94d3-50fbe9c35975'  # Korte afstandsradio
@@ -24,12 +24,12 @@ def verleng_bestekkoppelingen(eminfra_client: EMInfraClient,
                               einddatum: datetime = EINDDATUM,
                               dossiernummer: str = EDELTA_DOSSIERNUMMER,
                               output_excel_path: Path() = OUTPUT_EXCEL_PATH) -> None:
-    generator = eminfra_client.search_assets(query_dto=search_query, actief=True)
+    generator = eminfra_client.asset_service.search_assets(query_dto=search_query, actief=True)
     assets_updated = []
     for counter, asset in enumerate(generator, start=1):
         logging.debug(f'Processing ({counter}) asset: {asset.uuid}; naam: {asset.naam}; assettype: {asset.type.uri}')
 
-        bestekkoppelingen = eminfra_client.get_bestekkoppelingen_by_asset_uuid(asset_uuid=asset.uuid)
+        bestekkoppelingen = eminfra_client.bestek_service.get_bestekkoppeling_by_uuid(asset_uuid=asset.uuid)
 
         index, matching_bestekkoppeling = next(((i, x) for i, x in enumerate(bestekkoppelingen)
                                                 if x.status == BestekKoppelingStatusEnum.INACTIEF
@@ -48,7 +48,7 @@ def verleng_bestekkoppelingen(eminfra_client: EMInfraClient,
                 , "Einde koppeling": matching_bestekkoppeling.eindDatum
                 , "eminfra_link": f'https://apps.mow.vlaanderen.be/eminfra/assets/{asset.uuid}'
             })
-            eminfra_client.change_bestekkoppelingen_by_asset_uuid(asset.uuid, bestekkoppelingen)
+            eminfra_client.bestek_service.change_bestekkoppelingen_by_uuid(asset.uuid, bestekkoppelingen)
         else:
             logging.debug('geen overeenkomstige bestekkoppeling gevonden, ga verder met de volgende asset.')
             continue
@@ -70,8 +70,7 @@ if __name__ == '__main__':
     logging.info("Query assets...")
     search_query_BUS = build_query_search_assettype(assettype_uuid=ASSETTYPE_UUID_BUS)
     search_query_KAR = build_query_search_assettype(assettype_uuid=ASSETTYPE_UUID_KAR)
-    bestekRef_SPIE = eminfra_client.get_bestekref_by_eDelta_dossiernummer(
-        eDelta_dossiernummer=EDELTA_DOSSIERNUMMER)
+    bestekRef_SPIE = eminfra_client.bestek_service.get_bestekref(eDelta_dossiernummer=EDELTA_DOSSIERNUMMER)
 
     verleng_bestekkoppelingen(eminfra_client=eminfra_client, search_query=search_query_BUS, bestekRef=bestekRef_SPIE, assettype='BUS')
     verleng_bestekkoppelingen(eminfra_client=eminfra_client, search_query=search_query_KAR, bestekRef=bestekRef_SPIE, assettype='KAR')

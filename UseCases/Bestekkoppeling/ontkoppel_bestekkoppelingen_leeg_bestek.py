@@ -47,4 +47,4 @@ if __name__ == '__main__':
         # Er zijn minstens 2 bestekkoppelingen, waarvan maximum 1 zonder waardes. Als deze voorwaardes zijn vervuld, kan de bestekkoppeling gedeactiveerd worden.
         # Deactiveer de bestekkoppeling zonder waarde
         bestek_ref_uuid = matching_elements[0].bestekRef.uuid
-        eminfra_client.end_bestekkoppeling(asset_uuid=asset_uuid, bestek_ref_uuid=bestek_ref_uuid) # set no end_date. Ends the bestek today.
+        eminfra_client.bestek_service.end_bestekkoppeling_by_uuid(asset_uuid=asset_uuid, bestek_ref_uuid=bestek_ref_uuid) # set no end_date. Ends the bestek today.

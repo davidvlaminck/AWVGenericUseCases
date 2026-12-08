@@ -2,9 +2,9 @@ from datetime import datetime
 
 from API.clients.eminfra.EMInfraClient import EMInfraClient
 from API.clients.eminfra.EMInfraDomain import QueryDTO, ExpansionsDTO, PagingModeEnum, SelectionDTO, ExpressionDTO, TermDTO, \
-    OperatorEnum, LogicalOpEnum
+    OperatorEnum, LogicalOpEnum, BestekCategorieEnum
 from API.auth.enums import AuthType, Environment
-from utils.query_dto_helpers import BestekkoppelingSpec
+from API.clients.eminfra.query_dto_helpers import BestekkoppelingSpec
 
 
 if __name__ == '__main__':
@@ -19,9 +19,9 @@ if __name__ == '__main__':
     oud_eDelta_dossiernummer = 'VWT/CEW/2020/009-3'
     nieuw_eDelta_dossiernummer = 'AWV/VW/2024/1_P3'
 
-    bestekref1 = eminfra_client.get_bestekref_by_eDelta_dossiernummer(eDelta_dossiernummer=oud_eDelta_dossiernummer)
+    bestekref1 = eminfra_client.bestek_service.get_bestekref(eDelta_dossiernummer=oud_eDelta_dossiernummer)
     print(bestekref1)
-    bestekref2 = eminfra_client.get_bestekref_by_eDelta_dossiernummer(eDelta_dossiernummer=nieuw_eDelta_dossiernummer)
+    bestekref2 = eminfra_client.bestek_service.get_bestekref(eDelta_dossiernummer=nieuw_eDelta_dossiernummer)
     print(bestekref2)
 
     query_dto = QueryDTO(size=100, from_=0, pagingMode=PagingModeEnum.OFFSET,
@@ -33,18 +33,19 @@ if __name__ == '__main__':
                                              value=True),
                                      TermDTO(property='actiefBestek', operator=OperatorEnum.EQ,
                                              value=bestekref1.uuid, logicalOp=LogicalOpEnum.AND)])]))
-    for counter, asset in enumerate(eminfra_client.search_assets(query_dto)):
+    for counter, asset in enumerate(eminfra_client.asset_service.search_assets(query_dto)):
         print(f'Asset {counter + 1}: {asset.uuid}')
         if not asset.type.korteUri.startswith('lgc:'):
             print(f'Asset {counter + 1} is not a lgc type, skipped')
             continue
 
-        eminfra_client.replace_bestekkoppeling(
+        eminfra_client.bestek_service.replace_bestekkoppeling_by_uuid(
             asset_uuid=asset.uuid,
             spec=BestekkoppelingSpec(
                 eDelta_dossiernummer_old=oud_eDelta_dossiernummer,
                 eDelta_dossiernummer_new=nieuw_eDelta_dossiernummer,
                 start_datetime=datetime(2025, 4, 1),
+                categorie=BestekCategorieEnum.WERKBESTEK,
             ),
         )
 

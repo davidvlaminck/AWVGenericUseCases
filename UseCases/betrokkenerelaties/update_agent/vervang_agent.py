@@ -21,7 +21,7 @@ if __name__ == '__main__':
 
     logging.info(f'Zoek alle assets met {agent1.naam} als toezichter.')
     query_assets = build_query_search_assets(agent=agent1)
-    assets = eminfra_client.search_assets(query_dto=query_assets)
+    assets = eminfra_client.asset_service.search_assets(query_dto=query_assets)
 
     for asset in iter(assets):
         logging.info(f'Zoek de betrokkenerelatie bij asset: {asset.uuid}.')

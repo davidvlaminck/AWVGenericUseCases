@@ -44,7 +44,7 @@ if __name__ == '__main__':
     # Step 2. Store all the assets in a list.
     assets_with_parent = [
         asset
-        for asset in eminfra_client.search_assets(query_dto=query_dto)
+        for asset in eminfra_client.asset_service.search_assets(query_dto=query_dto)
         if asset.parent
     ]
 

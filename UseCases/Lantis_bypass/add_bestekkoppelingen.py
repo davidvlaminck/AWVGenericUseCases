@@ -3,14 +3,14 @@ import logging
 from datetime import datetime
 import re
 
-from API.clients.eminfra.EMInfraDomain import OperatorEnum, AssetDTO
+from API.clients.eminfra.EMInfraDomain import OperatorEnum, AssetDTO, BestekCategorieEnum
 from API.clients.eminfra.EMInfraClient import EMInfraClient
 from API.auth.enums import AuthType, Environment
 import pandas as pd
 from pathlib import Path
 
 from UseCases.utils import load_settings_path
-from utils.query_dto_helpers import BestekkoppelingSpec
+from API.clients.eminfra.query_dto_helpers import BestekkoppelingSpec
 
 
 def import_data_as_dataframe(filepath: Path, sheet_name: str = None):
@@ -107,18 +107,19 @@ def add_bestekkoppeling_if_missing(asset_uuid: str, eDelta_dossiernummer: str, s
     :param start_datetime:
     :return:
     """
-    huidige_bestekkoppelingen = eminfra_client.get_bestekkoppelingen_by_asset_uuid(asset_uuid=asset_uuid)
+    huidige_bestekkoppelingen = eminfra_client.bestek_service.get_bestekkoppeling_by_uuid(asset_uuid=asset_uuid)
     # check if there are currently no bestekkkoppelingen.
     if all(
             bestekkoppeling.bestekRef.eDeltaDossiernummer
             != eDelta_dossiernummer
             for bestekkoppeling in huidige_bestekkoppelingen
     ):
-        eminfra_client.add_bestekkoppeling(
+        eminfra_client.bestek_service.add_bestekkoppeling_by_uuid(
             asset_uuid=asset_uuid,
             spec=BestekkoppelingSpec(
                 eDelta_dossiernummer=eDelta_dossiernummer,
                 start_datetime=datetime(2024, 9, 1),
+                categorie=BestekCategorieEnum.WERKBESTEK,
             ),
         )
 

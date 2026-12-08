@@ -67,7 +67,7 @@ if __name__ == '__main__':
                                                value=True, logicalOp=LogicalOpEnum.AND)
                                      , TermDTO(property='toezichter', operator=OperatorEnum.EQ,
                                                value=toezichter_of_interest_uuid, logicalOp=LogicalOpEnum.AND)])]))
-    assets_bif = eminfra_client.search_all_assets(query_dto=query_dto)
+    assets_bif = eminfra_client.asset_service.search_all_assets(query_dto=query_dto)
 
     # Bochtafbakeningsinstallaties (Legacy) actief; toezichter (#9)
     query_dto = QueryDTO(size=100, from_=0, pagingMode=PagingModeEnum.OFFSET,
@@ -79,7 +79,7 @@ if __name__ == '__main__':
                                                 value=True, logicalOp=LogicalOpEnum.AND)
                                      , TermDTO(property='toezichter', operator=OperatorEnum.EQ,
                                                 value=toezichter_of_interest_uuid, logicalOp=LogicalOpEnum.AND)])]))
-    assets_baf = eminfra_client.search_assets(query_dto=query_dto)
+    assets_baf = eminfra_client.asset_service.search_assets(query_dto=query_dto)
 
     # whitelist of assets in the municipalities Deinze and Zulte
     uuid_whitelist_deinze = ['767bcacb-8e33-4037-96ff-3d477c785e71', '7c85114f-13fd-4f60-8544-75c82c388d59', '8b6e4897-13dd-41cd-bc9f-0c1a0c8330c0']

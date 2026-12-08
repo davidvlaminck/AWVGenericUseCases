@@ -33,7 +33,7 @@ def import_data(filepath: Path):
 def get_startdate(asset: AssetDTO) -> datetime.datetime | None:
     start_date = None
     # Ophalen van de eigenschap "datumOprichtingObject" van de VR (OTL)
-    eigenschapwaarden = eminfra_client.get_eigenschapwaarden(assetId=asset.uuid,
+    eigenschapwaarden = eminfra_client.eigenschap_service.get_eigenschapwaarden(assetId=asset.uuid,
                                                              eigenschap_naam='datumOprichtingObject')
     if len(eigenschapwaarden) != 1:
         logging.debug(f'Asset: {asset.uuid} ontbreekt de eigenschap "datumOprichtingObject"')
@@ -64,8 +64,8 @@ if __name__ == '__main__':
     settings_path = load_settings_path()
     eminfra_client = EMInfraClient(env=Environment.PRD, auth_type=AuthType.JWT, settings_path=settings_path)
 
-    bestekref_swarco = eminfra_client.get_bestekref_by_eDelta_dossiernummer('VWT/INN/2020/011_004AWV/TLC_1')
-    bestekref_yunex = eminfra_client.get_bestekref_by_eDelta_dossiernummer('VWT/INN/2020/011_004AWV/TLC_2')
+    bestekref_swarco = eminfra_client.bestek_service.get_bestekref(eDelta_dossiernummer='VWT/INN/2020/011_004AWV/TLC_1')
+    bestekref_yunex = eminfra_client.bestek_service.get_bestekref(eDelta_dossiernummer='VWT/INN/2020/011_004AWV/TLC_2')
 
     df_assets = import_data(filepath=Path().home() / 'Downloads' / 'VerkeersRegelinstallatie' / 'VR_OTL-Legacy.xlsx')
 
@@ -77,8 +77,8 @@ if __name__ == '__main__':
             continue
 
         # Ophalen van de bestaande assets (AssetDTO)
-        asset_otl = next(eminfra_client.search_asset_by_uuid(asset_uuid=asset.vr_otl_uuid), None)
-        asset_lgc = next(eminfra_client.search_asset_by_uuid(asset_uuid=asset.vr_lgc_uuid), None)
+        asset_otl = next(eminfra_client.asset_service.search_asset_by_uuid(asset_uuid=asset.vr_otl_uuid), None)
+        asset_lgc = next(eminfra_client.asset_service.search_asset_by_uuid(asset_uuid=asset.vr_lgc_uuid), None)
 
         startdate = get_startdate(asset=asset_otl)
         if not startdate:
@@ -86,7 +86,7 @@ if __name__ == '__main__':
             continue
 
         # Ophalen van de bestekken van de VRLegacy.
-        bestekken_lgc = eminfra_client.get_bestekkoppelingen_by_asset_uuid(asset_uuid=asset_lgc.uuid)
+        bestekken_lgc = eminfra_client.bestek_service.get_bestekkoppeling_by_uuid(asset_uuid=asset_lgc.uuid)
         bestekken_lgc_update = copy.deepcopy(bestekken_lgc)
 
         # Logica toepassen in functie van de aannemer (Swarco of Yunex).
@@ -124,7 +124,7 @@ if __name__ == '__main__':
         # Alle Bestekkoppelingen updaten
         if len(bestekken_lgc_update) > len(bestekken_lgc):
             logging.info(f'Process asset: "{asset_lgc.uuid}". Updating bestekkoppelingen.')
-            eminfra_client.change_bestekkoppelingen_by_asset_uuid(asset_uuid=asset_lgc.uuid, bestekkoppelingen=bestekken_lgc_update)
+            eminfra_client.bestek_service.change_bestekkoppelingen_by_uuid(asset_uuid=asset_lgc.uuid, bestekkoppelingen=bestekken_lgc_update)
 
         # Info tijdelijk wegschrijven
         # for idx, i in enumerate(bestekken_lgc):

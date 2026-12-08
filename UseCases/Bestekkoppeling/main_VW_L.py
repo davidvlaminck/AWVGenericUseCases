@@ -19,12 +19,12 @@ if __name__ == '__main__':
     eminfra_client = EMInfraClient(env=environment, auth_type=AuthType.JWT, settings_path=settings_path)
 
     # get_bestekkoppelingen_by_asset_uuid
-    bestekkoppelingen = eminfra_client.get_bestekkoppelingen_by_asset_uuid(asset_uuid=asset_uuid)
+    bestekkoppelingen = eminfra_client.bestek_service.get_bestekkoppeling_by_uuid(asset_uuid=asset_uuid)
     for index, p in enumerate(bestekkoppelingen):
         print(f'Bestekkoppeling {index + 1}: {p}')
 
     # get_bestekref_by_eDelta_dossiernummer
-    bestekref1 = eminfra_client.get_bestekref_by_eDelta_dossiernummer(eDelta_dossiernummer=eDelta_dossiernummer)
+    bestekref1 = eminfra_client.bestek_service.get_bestekref(eDelta_dossiernummer=eDelta_dossiernummer)
     print(bestekref1)
 
     # in bestekkopelingen, the koppeling with eDelta_dossiernummer = 'VWT/CEW/2020/009-2' needs to get an end_date of
