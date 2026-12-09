@@ -26,6 +26,19 @@ if __name__ == '__main__':
     dummy_eDelta_dossiernummer = 'VWT/CEW/2020/009-2'
     bestekref = eminfra_client.bestek_service.get_bestekref(eDelta_dossiernummer=dummy_eDelta_dossiernummer)
 
+    # change bestekkoppelingen
+    dummy_asset_uuid = '000d450f-157a-42b6-acb2-a303a3226110'
+    dummy_bestekkoppelingen = eminfra_client.bestek_service.get_bestekkoppeling_by_uuid(asset_uuid=dummy_asset_uuid)
+    eminfra_client.bestek_service.change_bestekkoppelingen_by_uuid(
+        asset_uuid=dummy_asset_uuid, bestekkoppelingen=dummy_bestekkoppelingen)
+
+    # adjust date bestekkoppeling
+    dummy_asset_uuid = '000d450f-157a-42b6-acb2-a303a3226110'
+    dummy_bestekref = eminfra_client.bestek_service.get_bestekref(eDelta_dossiernummer='VWT/CEW/2020/009-2')
+    eminfra_client.bestek_service.adjust_date_bestekkoppeling_by_uuid(
+        asset_uuid=dummy_asset_uuid, bestek_ref_uuid=dummy_bestekref.uuid,
+        start_datetime=datetime(2020, 1, 1), end_datetime=datetime(2020, 12, 31))
+
     # add bestekkoppeling
     dummy_asset_uuid = '000d450f-157a-42b6-acb2-a303a3226110'
     dummy_bestekkoppeling_spec = BestekkoppelingSpec(
