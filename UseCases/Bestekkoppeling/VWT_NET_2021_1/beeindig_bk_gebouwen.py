@@ -30,10 +30,10 @@ if __name__ == '__main__':
     )
 
     # filter dataframe to only include rows where the bestekkoppeling column is not null
-    df_assets.dropna(subset=[EDELTA_DOSSIERNUMMER], inplace=True)
+    df_assets_filtered = df_assets.dropna(subset=[EDELTA_DOSSIERNUMMER])
 
     # adjust date bestekkoppeling
-    for idx, df_row in df_assets.iterrows():
+    for idx, df_row in df_assets_filtered.iterrows():
         asset_uuid = df_row["assetId.identificator"][0:36]
         eminfra_client.bestek_service.adjust_date_bestekkoppeling_by_uuid(
             asset_uuid=asset_uuid, bestek_ref_uuid=bestekref.uuid, start_datetime=None, end_datetime=END_DATETIME)
