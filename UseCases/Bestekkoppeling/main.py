@@ -1,24 +1,17 @@
-import os
 from datetime import datetime
 from pathlib import Path
 
-import pandas as pd
-
-from API import AWVAppAuthenticator
 from API.clients.eminfra.EMInfraClient import EMInfraClient
 from API.auth.enums import AuthType, Environment
-from API.clients.eminfra.EMInfraDomain import BestekKoppeling, BestekKoppelingStatusEnum, BestekCategorieEnum, QueryDTO, \
-    PagingModeEnum, SelectionDTO, ExpressionDTO, TermDTO, OperatorEnum
+from API.clients.eminfra.EMInfraDomain import BestekCategorieEnum
 from API.clients.eminfra.query_dto_helpers import BestekkoppelingSpec
-from UseCases.utils import load_settings_path
-from utils.date_helpers import format_datetime
 
 
 if __name__ == '__main__':
     config_path = Path(__file__).parent.parent / "config" / "settings_AWV_applications.json"
     eminfra_client = EMInfraClient(env=Environment.PRD, auth_type=AuthType.JWT, settings_path=config_path)
 
-    # get bestekkoppeling
+    # get bestekkoppelingen
     dummy_asset_uuid = '000d450f-157a-42b6-acb2-a303a3226110'
     bestekkoppelingen = eminfra_client.bestek_service.get_bestekkoppeling_by_uuid(asset_uuid=dummy_asset_uuid)
 
