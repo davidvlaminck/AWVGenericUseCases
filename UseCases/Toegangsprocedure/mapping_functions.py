@@ -3,10 +3,15 @@ Mapping functions for Toegangsprocedure Excel transformation.
 
 Each function takes one or more source column values and returns the value
 for a single target column in the template.
+
+Functions that need EMInfra data accept an `asset` (AssetDTO) parameter
+which should be retrieved via `eminfra_client.asset_service.get_asset_by_uuid(uuid)`.
 """
 
-from datetime import datetime
-from typing import Optional, Any
+from typing import Optional, Any, TYPE_CHECKING
+
+if TYPE_CHECKING:
+    from API.clients.eminfra.EMInfraDomain import AssetDTO, AssetDTOToestand
 
 
 # ──────────────────────────────────────────────────────────────
@@ -18,41 +23,57 @@ def map_typeURI() -> str:
     return "https://wegenenverkeer.data.vlaanderen.be/ns/implementatieelement#Toegangsprocedure"
 
 
-def map_isActief() -> bool:
-    """Default active status."""
-    return True
-
-
 def map_assetId_toegekendDoor() -> str:
     """Fixed value for who assigned the asset ID."""
     return "AWV"
 
 
-def map_geometry_default() -> str:
-    """Default placeholder geometry."""
+# ──────────────────────────────────────────────────────────────
+# Mappings that require AssetDTO from EMInfra
+# ──────────────────────────────────────────────────────────────
+
+def map_isActief(asset: "AssetDTO") -> bool:
+    """Get active status from AssetDTO."""
+    return asset.actief
+
+
+def map_geometry(asset: "AssetDTO", eminfra_client) -> Optional[str]:
+    """Get geometry WKT from asset via GeometrieService."""
+    try:
+        geometrie_kenmerk = eminfra_client.geometrie_service.get_geometrie(asset)
+        if geometrie_kenmerk and geometrie_kenmerk.logs:
+            # Return the WKT from the first log
+            return geometrie_kenmerk.logs[0].wkt
+    except Exception:
+        pass
+    # Fallback to default placeholder
     return "POINT Z (200000 200000 0)"
+
+
+def map_toestand(asset: "AssetDTO", eminfra_toestand: Optional[str] = None, toestand: Optional[str] = None) -> Optional[str]:
+    """Get toestand from AssetDTO (preferred) or fallback to source columns."""
+    if asset.toestand is not None:
+        return asset.toestand.value
+    return eminfra_toestand or toestand
 
 
 # ──────────────────────────────────────────────────────────────
 # Direct mappings (1:1 from source)
 # ──────────────────────────────────────────────────────────────
 
-def map_assetId_identificator(eminfra_assetId_identificator: Optional[str]) -> Optional[str]:
-    """Map eminfra.assetId.identificator → assetId.identificator."""
-    return eminfra_assetId_identificator
+def map_assetId_identificator(asset: Optional["AssetDTO"] = None, counter: Optional[str] = None) -> Optional[str]:
+    """Use asset UUID from EMInfra if available, otherwise generate from counter."""
+    if asset and asset.uuid:
+        return asset.uuid
+    return f'Toegangsprocedure_{counter}' if counter else None
 
 
-def map_geometry() -> str:
-    """Copy asset geometry."""
-    return "POINT Z (200000 200000 0)"
+def map_naam(sitecode: Optional[str], sitenaam: Optional[str]) -> Optional[str]:
+    """Map Sitecode (preferred) or Sitenaam → naam."""
+    return sitecode or sitenaam
 
 
-def map_naam(eminfra_naam: Optional[str], sitenaam: Optional[str]) -> Optional[str]:
-    """Map eminfra.naam (preferred) or Sitenaam → naam."""
-    return eminfra_naam or sitenaam
-
-
-def map_omschrijving(omschrijving_toegang: Optional[str], omschrijving_lokaal: Optional[str], omschrijving_parkeren: Optional[str]) -> Optional[str]:
+def map_omschrijving(omschrijving_toegang: Optional[str], omschrijving_lokaal: Optional[str], omschrijving_parkeren: Optional[str], aandachtspunten: Optional[str]) -> Optional[str]:
     """Combine description fields into omschrijving."""
     parts = []
     if omschrijving_toegang:
@@ -61,14 +82,9 @@ def map_omschrijving(omschrijving_toegang: Optional[str], omschrijving_lokaal: O
         parts.append(f"Lokaal: {omschrijving_lokaal}")
     if omschrijving_parkeren:
         parts.append(f"Parkeren: {omschrijving_parkeren}")
+    if aandachtspunten:
+        parts.append(f"Aandachtspunten: {aandachtspunten}")
     return "\n".join(parts) if parts else None
-
-
-def map_toestand(eminfra_toestand: Optional[str], toestand: Optional[str]) -> Optional[str]:
-    """Map eminfra.toestand (preferred) or toestand → toestand.
-    Overnemen van de asset zelf.
-    """
-    return eminfra_toestand or toestand
 
 
 def map_typeSleutel(sleutel: Optional[str]) -> Optional[str]:
@@ -85,12 +101,13 @@ def map_typeSleutel(sleutel: Optional[str]) -> Optional[str]:
 # Transformations
 # ──────────────────────────────────────────────────────────────
 
-def map_aandachtspunt(aandachtspunten: Optional[str]) -> Optional[str]:
+def map_aandachtspunt(omschrijving_parkeren: Optional[str], omschrijving_toegang: Optional[str], aandachtspunten: Optional[str]) -> Optional[str]:
     """Map Aandachtspunten → aandachtspunt[] with normalization."""
-    if not aandachtspunten:
+    # Priority: explicit Aandachtspunten column, then Omschrijving - Parkeren, then Omschrijving - Toegang
+    val = aandachtspunten or omschrijving_parkeren or omschrijving_toegang
+    if not val:
         return None
-    # Normalize known values
-    val = aandachtspunten.strip().lower()
+    val = val.strip().lower()
     mapping = {
         "botser nodig": "botser-nodig",
         "botser-nodig": "botser-nodig",
@@ -99,7 +116,7 @@ def map_aandachtspunt(aandachtspunten: Optional[str]) -> Optional[str]:
         "niet machinaal bereikbaar": "niet-machinaal-bereikbaar",
         "niet-machinaal-bereikbaar": "niet-machinaal-bereikbaar",
     }
-    return mapping.get(val, aandachtspunten)
+    return mapping.get(val, val)
 
 
 def map_toegangstijden_toegangstijden(toegangstijden: Optional[str]) -> Optional[str]:
@@ -119,14 +136,11 @@ def map_toegangstijden_toegangstijden(toegangstijden: Optional[str]) -> Optional
     return mapping.get(val, toegangstijden)
 
 
-def map_toegangstijden_opmerking(toegangstijden: Optional[str], omschrijving_toegang: Optional[str]) -> Optional[str]:
-    """Create opmerking from access times and description."""
-    parts = []
-    if toegangstijden:
-        parts.append(f"Toegangstijden: {toegangstijden}")
-    if omschrijving_toegang:
-        parts.append(f"Details: {omschrijving_toegang}")
-    return "\n".join(parts) if parts else None
+def map_toegangstijden_opmerking(toegangstijden: Optional[str]) -> Optional[str]:
+    """Create opmerking from access times."""
+    if not toegangstijden:
+        return None
+    return f"Toegangstijden: {toegangstijden}"
 
 
 def map_bijlage_nota(omschrijving_lokaal: Optional[str], omschrijving_parkeren: Optional[str]) -> Optional[str]:
@@ -141,7 +155,7 @@ def map_bijlage_nota(omschrijving_lokaal: Optional[str], omschrijving_parkeren: 
 
 def map_bijlage_type() -> Optional[str]:
     """Default bijlage type."""
-    return "andere"  # default, could be made configurable
+    return "andere"
 
 
 def map_bijlage_website() -> Optional[str]:
@@ -150,61 +164,80 @@ def map_bijlage_website() -> Optional[str]:
 
 
 # ──────────────────────────────────────────────────────────────
-# Mapping registry - defines which function maps to which target column
+# High-level function to fetch asset and apply all mappings
 # ──────────────────────────────────────────────────────────────
 
-MAPPING_REGISTRY = {
-    # target_column: (function, [source_column_names])
-    "typeURI": (map_typeURI, []),
-    "assetId.identificator": (map_assetId_identificator, ["eminfra.assetId.identificator"]),
-    "assetId.toegekendDoor": (map_assetId_toegekendDoor, []),
-    "aandachtspunt[]": (map_aandachtspunt, ["Omschrijving - Parkeren",	"Omschrijving - Toegang", "Aandachtspunten"]),
-    # "geometry": (map_geometry_default, []),
-    "isActief": (map_isActief, []),
-    "naam": (map_naam, ["Sitecode", "Sitenaam"]),
-    "omschrijving": (map_omschrijving, ["Omschrijving - Toegang", "Omschrijving - Lokaal", "Omschrijving - Parkeren",
-                                        "Aandachtspunten"]),
-    "toegangstijden[].opmerking": (map_toegangstijden_opmerking, ["Toegangstijden"]),
-    "toegangstijden[].toegangstijden": (map_toegangstijden_toegangstijden, ["Toegangstijden"]),
-    "toestand": (map_toestand, ["eminfra.toestand"]),
-    "typeSleutel[]": (map_typeSleutel, ["Sleutel"]),
-}
-
-
-def apply_mapping(row: dict, target_column: str) -> Any:
+def get_asset_from_row(row: dict, eminfra_client) -> Optional["AssetDTO"]:
     """
-    Apply a single mapping function to a row of data.
+    Retrieve AssetDTO from EMInfra using the UUID from the source row.
     
-    Args:
-        row: Dictionary of source column values
-        target_column: Name of target column to compute
-        
-    Returns:
-        Computed value for the target column
+    Looks for UUID in: eminfra.assetId.identificator, assetId.identificator
     """
-    if target_column not in MAPPING_REGISTRY:
-        raise ValueError(f"Unknown target column: {target_column}")
-    
-    func, source_columns = MAPPING_REGISTRY[target_column]
-    args = [row.get(col) for col in source_columns]
-    return func(*args)
+    uuid = row.get("eminfra.assetId.identificator") or row.get("assetId.identificator")
+    if not uuid:
+        return None
+    try:
+        return eminfra_client.asset_service.get_asset_by_uuid(uuid)
+    except Exception:
+        return None
 
 
-def apply_all_mappings(row: dict) -> dict:
+def apply_all_mappings(row: dict, eminfra_client, counter: int = 1) -> dict:
     """
     Apply all mappings to a row and return complete target row.
     
     Args:
         row: Dictionary of source column values
+        eminfra_client: EMInfraClient instance for fetching asset data
+        counter: Row counter for generating assetId.identificator
         
     Returns:
         Dictionary with all target columns populated
     """
+    # Fetch asset from EMInfra
+    asset = get_asset_from_row(row, eminfra_client)
+    
     result = {}
-    for target_col in MAPPING_REGISTRY:
-        try:
-            result[target_col] = apply_mapping(row, target_col)
-        except Exception as e:
-            result[target_col] = None
-            # Could log error here
+    
+    # Mappings that don't need asset
+    result["typeURI"] = map_typeURI()
+    result["assetId.toegekendDoor"] = map_assetId_toegekendDoor()
+    result["assetId.identificator"] = map_assetId_identificator(asset=asset, counter=str(counter))
+    result["naam"] = map_naam(row.get("Sitecode"), row.get("Sitenaam"))
+    result["omschrijving"] = map_omschrijving(
+        row.get("Omschrijving - Toegang"),
+        row.get("Omschrijving - Lokaal"),
+        row.get("Omschrijving - Parkeren"),
+        row.get("Aandachtspunten")
+    )
+    result["typeSleutel[]"] = map_typeSleutel(row.get("Sleutel"))
+    result["aandachtspunt[]"] = map_aandachtspunt(
+        row.get("Omschrijving - Parkeren"),
+        row.get("Omschrijving - Toegang"),
+        row.get("Aandachtspunten")
+    )
+    result["toegangstijden[].toegangstijden"] = map_toegangstijden_toegangstijden(row.get("Toegangstijden"))
+    result["toegangstijden[].opmerking"] = map_toegangstijden_opmerking(row.get("Toegangstijden"))
+    result["bijlage[].nota"] = map_bijlage_nota(
+        row.get("Omschrijving - Lokaal"),
+        row.get("Omschrijving - Parkeren")
+    )
+    result["bijlage[].type"] = map_bijlage_type()
+    result["bijlage[].website"] = map_bijlage_website()
+    
+    # Mappings that need asset
+    if asset:
+        result["isActief"] = map_isActief(asset)
+        result["geometry"] = map_geometry(asset, eminfra_client)
+        result["toestand"] = map_toestand(
+            asset,
+            row.get("eminfra.toestand"),
+            row.get("toestand")
+        )
+    else:
+        # Fallbacks when asset not found
+        result["isActief"] = True
+        result["geometry"] = "POINT Z (200000 200000 0)"
+        result["toestand"] = row.get("eminfra.toestand") or row.get("toestand")
+    
     return result
