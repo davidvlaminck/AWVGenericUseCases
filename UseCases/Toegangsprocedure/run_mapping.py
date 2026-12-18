@@ -1,22 +1,27 @@
 """
 Runner script to apply Toegangsprocedure mappings from source Excel to template.
+Uses EMInfraClient to fetch asset data for isActief, geometry, and toestand.
 """
 
 import openpyxl
 from pathlib import Path
 from typing import Dict, Any, List
 
-from mapping_functions import MAPPING_REGISTRY, apply_all_mappings
+from API.clients.eminfra.EMInfraClient import EMInfraClient
+from API.auth.enums import AuthType, Environment
+
+from mapping_functions import apply_all_mappings
 
 
-SOURCE_FILE = Path("Toegang sites AWV_incl_betrokkenen.xlsx")
-TEMPLATE_FILE = Path("Toegangsprocedure_template.xlsx")
-OUTPUT_FILE = Path("DA-2026-XXXXX_Toegangsprocedure_output.xlsx")
+BASE_DIR = Path(__file__).parent
+SOURCE_FILE = BASE_DIR / "Toegang sites AWV_incl_betrokkenen.xlsx"
+TEMPLATE_FILE = BASE_DIR / "Toegangsprocedure_template.xlsx"
+OUTPUT_FILE = BASE_DIR / "Toegangsprocedure_output.xlsx"
 SOURCE_SHEET = "Toegang sites_betrokkenen"
 TARGET_SHEET = "imp#Toegangsprocedure"
 
 
-def read_source_rows() -> List[Dict[str, Any]]:
+def read_source_rows(limit: int = None) -> List[Dict[str, Any]]:
     """Read all data rows from source sheet as list of dicts."""
     wb = openpyxl.load_workbook(SOURCE_FILE, data_only=True)
     ws = wb[SOURCE_SHEET]
@@ -25,7 +30,9 @@ def read_source_rows() -> List[Dict[str, Any]]:
     headers = [cell.value for cell in ws[1]]
     
     rows = []
-    for row in ws.iter_rows(min_row=2, max_row=ws.max_row, values_only=True):
+    for i, row in enumerate(ws.iter_rows(min_row=2, max_row=ws.max_row, values_only=True)):
+        if limit and i >= limit:
+            break
         row_dict = dict(zip(headers, row))
         # Skip completely empty rows
         if any(v is not None for v in row_dict.values()):
@@ -34,7 +41,7 @@ def read_source_rows() -> List[Dict[str, Any]]:
     return rows
 
 
-def write_target_rows(rows: List[Dict[str, Any]]) -> None:
+def write_target_rows(rows: List[Dict[str, Any]], eminfra_client: EMInfraClient) -> None:
     """Write mapped rows to template, preserving formatting."""
     wb = openpyxl.load_workbook(TEMPLATE_FILE)
     ws = wb[TARGET_SHEET]
@@ -51,7 +58,7 @@ def write_target_rows(rows: List[Dict[str, Any]]) -> None:
     
     # Write each mapped row
     for i, source_row in enumerate(rows):
-        target_row = apply_all_mappings(source_row)
+        target_row = apply_all_mappings(source_row, eminfra_client, counter=i + 1)
         row_num = start_row + i
         
         for col_idx, header in enumerate(target_headers, 1):
@@ -63,12 +70,23 @@ def write_target_rows(rows: List[Dict[str, Any]]) -> None:
 
 
 def main():
-    print(f"Reading source from {SOURCE_FILE} [{SOURCE_SHEET}]...")
-    source_rows = read_source_rows()
+    # Test with first 5 rows only
+    LIMIT = 5
+    
+    print(f"Reading source from {SOURCE_FILE} [{SOURCE_SHEET}] (limit={LIMIT})...")
+    source_rows = read_source_rows(limit=LIMIT)
     print(f"Found {len(source_rows)} source rows")
     
+    # Initialize EMInfra client - settings file auto-discovered in ./config/ or parent dirs
+    print("Initializing EMInfra client (TEI environment, JWT auth)...")
+    eminfra_client = EMInfraClient(
+        env=Environment.TEI, 
+        auth_type=AuthType.JWT,
+        settings_path="settings_AWV_applications.json"  # Auto-resolved from ./config/ or parent dirs
+    )
+    
     print(f"Writing to template {TEMPLATE_FILE} [{TARGET_SHEET}]...")
-    write_target_rows(source_rows)
+    write_target_rows(source_rows, eminfra_client)
     
     print("Done!")
 
