@@ -21,7 +21,7 @@ TEMPLATE_FILE = BASE_DIR / "Toegangsprocedure_template.xlsx"
 OUTPUT_FILE = BASE_DIR / 'out' / f"{DAVIE_AANLEVERING}_{TIMESTAMP}_Toegangsprocedure_output.xlsx"
 SOURCE_SHEET = "Toegang sites_betrokkenen"
 TARGET_SHEET_ASSET = "imp#Toegangsprocedure"
-TARGET_SHEET_RELATIE = "imp#HeeftToegangsprocedure"
+TARGET_SHEET_RELATIE = "ond#HeeftToegangsprocedure"
 
 def read_source_rows(limit: int = None) -> List[Dict[str, Any]]:
     """Read all data rows from source sheet as list of dicts."""
@@ -69,7 +69,7 @@ def write_target_rows(rows: List[Dict[str, Any]], eminfra_client: EMInfraClient)
                 ws_heeft_toegangsprocedure.cell(row=row_num, column=col_idx, value=target_row_relaties[header])
 
     wb.save(OUTPUT_FILE)
-    print(f"Written {len(rows)} rows to {OUTPUT_FILE}")
+    print(f"Written {len(rows)} rows (assets and relations) to {OUTPUT_FILE}")
 
 
 def main():
