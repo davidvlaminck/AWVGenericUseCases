@@ -107,27 +107,35 @@ def map_typeSleutel(sleutel: Optional[str]) -> Optional[str]:
 def map_aandachtspunt(omschrijving_parkeren: Optional[str], omschrijving_toegang: Optional[str], aandachtspunten: Optional[str]) -> Optional[str]:
     """Map Aandachtspunten → aandachtspunt[] with normalization."""
     # Priority: explicit Aandachtspunten column, then Omschrijving - Parkeren, then Omschrijving - Toegang
-    val = aandachtspunten or omschrijving_parkeren or omschrijving_toegang
-    if not val:
-        return None
-    val = val.strip().lower()
-    mapping = {
+    mapping_aandachtspunten = {
         "botser nodig": "botser-nodig",
         "botser-nodig": "botser-nodig",
+        "bots": "botser-nodig",
         "hoogtewerker nodig": "hoogtewerker-nodig",
         "hoogtewerker-nodig": "hoogtewerker-nodig",
+        "hoogtewerker": "hoogtewerker-nodig",
         "niet machinaal bereikbaar": "niet-machinaal-bereikbaar",
         "niet-machinaal-bereikbaar": "niet-machinaal-bereikbaar",
     }
-    return mapping.get(val, val)
+
+    candidate_text_fields = []
+    if aandachtspunten:
+        candidate_text_fields.append(aandachtspunten.strip().lower())
+    if omschrijving_parkeren:
+        candidate_text_fields.append(omschrijving_parkeren.strip().lower())
+    if omschrijving_toegang:
+        candidate_text_fields.append(omschrijving_toegang.strip().lower())
+
+    for text_field in candidate_text_fields:
+        for key, mapped_value in mapping_aandachtspunten.items():
+            if key in text_field:
+                return mapped_value
+    return None
 
 
-def map_toegangstijden_toegangstijden(toegangstijden: Optional[str]) -> Optional[str]:
+def map_toegangstijden(toegangstijden: Optional[str]) -> Optional[str]:
     """Normalize Toegangstijden → toegangstijden[].toegangstijden."""
-    if not toegangstijden:
-        return None
-    val = toegangstijden.strip().lower()
-    mapping = {
+    mapping_toegangstijden = {
         "24 x 24": "24-7",
         "24/7": "24-7",
         "24-7": "24-7",
@@ -136,7 +144,13 @@ def map_toegangstijden_toegangstijden(toegangstijden: Optional[str]) -> Optional
         "tijdens kantooruren": "tijdens-kantooruren",
         "tijdens-kantooruren": "tijdens-kantooruren",
     }
-    return mapping.get(val, toegangstijden)
+    if not toegangstijden:
+        return None
+    toegangstijden = toegangstijden.strip().lower()
+    for key, mapped_value in mapping_toegangstijden.items():
+        if key in toegangstijden:
+            return mapped_value
+    return None
 
 
 def map_toegangstijden_opmerking(toegangstijden: Optional[str]) -> Optional[str]:
@@ -219,7 +233,7 @@ def apply_all_mappings(row: dict, eminfra_client, counter: int = 1) -> dict:
         row.get("Omschrijving - Toegang"),
         row.get("Aandachtspunten")
     )
-    result["toegangstijden[].toegangstijden"] = map_toegangstijden_toegangstijden(row.get("Toegangstijden"))
+    result["toegangstijden[].toegangstijden"] = map_toegangstijden(row.get("Toegangstijden"))
     result["toegangstijden[].opmerking"] = map_toegangstijden_opmerking(row.get("Toegangstijden"))
     result["bijlage[].nota"] = map_bijlage_nota(
         row.get("Omschrijving - Lokaal"),
