@@ -11,17 +11,17 @@ from typing import Dict, Any, List
 from API.clients.eminfra.EMInfraClient import EMInfraClient
 from API.auth.enums import AuthType, Environment
 
-from mapping_functions import apply_all_mappings
+from mapping_functions import apply_asset_mappings, apply_relation_mappings
 
 DAVIE_AANLEVERING = 'DA-2026-XXXXX'
-TIMESTAMP = datetime.today().strftime("%Y%m%d")
+TIMESTAMP = datetime.today().strftime("%Y%m%d-%H%M%S")
 BASE_DIR = Path(__file__).parent
 SOURCE_FILE = BASE_DIR / "Toegang sites AWV_incl_betrokkenen.xlsx"
 TEMPLATE_FILE = BASE_DIR / "Toegangsprocedure_template.xlsx"
 OUTPUT_FILE = BASE_DIR / 'out' / f"{DAVIE_AANLEVERING}_{TIMESTAMP}_Toegangsprocedure_output.xlsx"
 SOURCE_SHEET = "Toegang sites_betrokkenen"
-TARGET_SHEET = "imp#Toegangsprocedure"
-
+TARGET_SHEET_ASSET = "imp#Toegangsprocedure"
+TARGET_SHEET_RELATIE = "imp#HeeftToegangsprocedure"
 
 def read_source_rows(limit: int = None) -> List[Dict[str, Any]]:
     """Read all data rows from source sheet as list of dicts."""
@@ -46,26 +46,27 @@ def read_source_rows(limit: int = None) -> List[Dict[str, Any]]:
 def write_target_rows(rows: List[Dict[str, Any]], eminfra_client: EMInfraClient) -> None:
     """Write mapped rows to template, preserving formatting."""
     wb = openpyxl.load_workbook(TEMPLATE_FILE)
-    ws = wb[TARGET_SHEET]
-    
+    ws_toegangsprocedure = wb[TARGET_SHEET_ASSET]
+    ws_heeft_toegangsprocedure = wb[TARGET_SHEET_RELATIE]
+
     # Get target headers from row 1
-    target_headers = [cell.value for cell in ws[1]]
-    
-    # Find first empty row (template has dummy data in rows 2-5)
+    target_headers_assets = [cell.value for cell in ws_toegangsprocedure[1]]
+    target_headers_relaties = [cell.value for cell in ws_heeft_toegangsprocedure[1]]
+
     start_row = 2
-    while start_row <= ws.max_row:
-        if ws.cell(row=start_row, column=1).value is None:
-            break
-        start_row += 1
-    
+
     # Write each mapped row
     for i, source_row in enumerate(rows):
-        target_row = apply_all_mappings(source_row, eminfra_client, counter=i + 1)
+        target_row_assets = apply_asset_mappings(source_row, eminfra_client, counter=i+1)
+        target_row_relaties = apply_relation_mappings(source_row, eminfra_client, counter=i+1)
         row_num = start_row + i
         
-        for col_idx, header in enumerate(target_headers, 1):
-            if header in target_row:
-                ws.cell(row=row_num, column=col_idx, value=target_row[header])
+        for col_idx, header in enumerate(target_headers_assets, 1):
+            if header in target_row_assets:
+                ws_toegangsprocedure.cell(row=row_num, column=col_idx, value=target_row_assets[header])
+        for col_idx, header in enumerate(target_headers_relaties, 1):
+            if header in target_row_relaties:
+                ws_heeft_toegangsprocedure.cell(row=row_num, column=col_idx, value=target_row_relaties[header])
 
     wb.save(OUTPUT_FILE)
     print(f"Written {len(rows)} rows to {OUTPUT_FILE}")
@@ -73,23 +74,23 @@ def write_target_rows(rows: List[Dict[str, Any]], eminfra_client: EMInfraClient)
 
 def main():
     # Test with first X rows only
-    LIMIT = None
+    LIMIT = 1
     
     print(f"Reading source from {SOURCE_FILE} [{SOURCE_SHEET}] (limit={LIMIT})...")
     source_rows = read_source_rows(limit=LIMIT)
     print(f"Found {len(source_rows)} source rows")
     
     # Initialize EMInfra client - settings file auto-discovered in ./config/ or parent dirs
-    print("Initializing EMInfra client (TEI environment, JWT auth)...")
+    print("Initializing EMInfra client (PRD environment, JWT auth)...")
     eminfra_client = EMInfraClient(
         env=Environment.PRD,
         auth_type=AuthType.JWT,
         settings_path="settings_AWV_applications.json"  # Auto-resolved from ./config/ or parent dirs
     )
-    
-    print(f"Writing to template {TEMPLATE_FILE} [{TARGET_SHEET}]...")
+
+    print(f"Writing to template {TEMPLATE_FILE} [{TARGET_SHEET_ASSET}|{TARGET_SHEET_RELATIE}]...")
     write_target_rows(source_rows, eminfra_client)
-    
+
     print("Done!")
 
 
