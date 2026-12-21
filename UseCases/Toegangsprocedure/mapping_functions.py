@@ -90,6 +90,16 @@ def map_omschrijving(omschrijving_toegang: Optional[str], omschrijving_lokaal: O
     return "\n".join(parts) if parts else None
 
 
+def map_typeBadge(badge: Optional[str]) -> Optional[str]:
+    """Map Badge → typeBadge[]."""
+    if not badge:
+        return None
+    badge_lower = badge.lower()
+    if "badge" in badge_lower:
+        return "facilitair-bedrijf"
+    return None
+
+
 def map_typeSleutel(sleutel: Optional[str]) -> Optional[str]:
     """Map Sleutel → typeSleutel[]."""
     if not sleutel:
@@ -97,7 +107,7 @@ def map_typeSleutel(sleutel: Optional[str]) -> Optional[str]:
     sleutel_lower = sleutel.lower()
     if "yale" in sleutel_lower:
         return "yale-5"
-    return sleutel
+    return None
 
 
 # ──────────────────────────────────────────────────────────────
@@ -139,10 +149,10 @@ def map_toegangstijden(toegangstijden: Optional[str]) -> Optional[str]:
         "24 x 24": "24-7",
         "24/7": "24-7",
         "24-7": "24-7",
-        "op afspraak": "op-afspraak",
-        "op-afspraak": "op-afspraak",
-        "tijdens kantooruren": "tijdens-kantooruren",
-        "tijdens-kantooruren": "tijdens-kantooruren",
+        "24": "24-7",
+        "afspraak": "op-afspraak",
+        "diensturen": "tijdens-kantooruren",
+        "kantooruren": "tijdens-kantooruren",
     }
     if not toegangstijden:
         return None
@@ -150,6 +160,7 @@ def map_toegangstijden(toegangstijden: Optional[str]) -> Optional[str]:
     for key, mapped_value in mapping_toegangstijden.items():
         if key in toegangstijden:
             return mapped_value
+    # todo
     return None
 
 
@@ -228,6 +239,7 @@ def apply_all_mappings(row: dict, eminfra_client, counter: int = 1) -> dict:
         row.get("Aandachtspunten")
     )
     result["typeSleutel[]"] = map_typeSleutel(row.get("Sleutel"))
+    result["typeBadge[]"] = map_typeBadge(row.get("Sleutel"))
     result["aandachtspunt[]"] = map_aandachtspunt(
         row.get("Omschrijving - Parkeren"),
         row.get("Omschrijving - Toegang"),
@@ -246,5 +258,5 @@ def apply_all_mappings(row: dict, eminfra_client, counter: int = 1) -> dict:
     result["isActief"] = map_isActief(asset)
     result["geometry"] = map_geometry(asset, eminfra_client)
     result["toestand"] = map_toestand(asset)
-    
+
     return result
