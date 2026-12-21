@@ -254,22 +254,7 @@ def map_bijlage_website() -> Optional[str]:
 # High-level function to fetch asset and apply all mappings
 # ──────────────────────────────────────────────────────────────
 
-def get_asset_from_row(row: dict, eminfra_client) -> Optional["AssetDTO"]:
-    """
-    Retrieve AssetDTO from EMInfra using the UUID from the source row.
-    
-    Looks for UUID in: eminfra.assetId.identificator, assetId.identificator
-    """
-    uuid = row.get("eminfra.assetId.identificator") or row.get("assetId.identificator")
-    if not uuid:
-        return None
-    try:
-        return eminfra_client.asset_service.get_asset_by_uuid(asset_uuid=uuid)
-    except Exception:
-        return None
-
-
-def apply_asset_mappings(row: dict, eminfra_client, counter: int = 1) -> dict:
+def apply_asset_mappings(row: dict, asset: AssetDTO, eminfra_client, counter: int = 1) -> dict:
     """
     Apply all mappings to a row and return complete target row.
     
@@ -281,9 +266,6 @@ def apply_asset_mappings(row: dict, eminfra_client, counter: int = 1) -> dict:
     Returns:
         Dictionary with all target columns populated
     """
-    # Fetch asset from EMInfra
-    asset = get_asset_from_row(row, eminfra_client)
-    
     result = {}
     
     # Mappings that don't need asset
@@ -314,18 +296,16 @@ def apply_asset_mappings(row: dict, eminfra_client, counter: int = 1) -> dict:
 
     return result
 
-def apply_relation_mappings(row: dict, eminfra_client, counter: int = 1) -> dict:
+def apply_relation_mappings(row: dict, asset: AssetDTO, eminfra_client, counter: int = 1) -> dict:
     """
     Apply all mappings to a row for relation sheet and return complete target row.
 
     Args:
         row: Dictionary of source column values
+        asset: AssetDTO instance for the related asset
         eminfra_client: EMInfraClient instance for fetching asset data
         counter: Row counter for generating assetId.identificator
     """
-    # Fetch asset from EMInfra
-    asset = get_asset_from_row(row, eminfra_client)
-
     result = {}
 
     result["typeURI"] = 'https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftToegangsprocedure'

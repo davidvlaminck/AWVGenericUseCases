@@ -43,6 +43,21 @@ def read_source_rows(limit: int = None) -> List[Dict[str, Any]]:
     return rows
 
 
+def get_asset_from_row(row: dict, eminfra_client) -> Optional["AssetDTO"]:
+    """
+    Retrieve AssetDTO from EMInfra using the UUID from the source row.
+
+    Looks for UUID in: eminfra.assetId.identificator, assetId.identificator
+    """
+    uuid = row.get("eminfra.assetId.identificator") or row.get("assetId.identificator")
+    if not uuid:
+        return None
+    try:
+        return eminfra_client.asset_service.get_asset_by_uuid(asset_uuid=uuid)
+    except Exception:
+        return None
+
+
 def write_target_rows(rows: List[Dict[str, Any]], eminfra_client: EMInfraClient) -> None:
     """Write mapped rows to template, preserving formatting."""
     wb = openpyxl.load_workbook(TEMPLATE_FILE)
@@ -57,8 +72,11 @@ def write_target_rows(rows: List[Dict[str, Any]], eminfra_client: EMInfraClient)
 
     # Write each mapped row
     for i, source_row in enumerate(rows):
-        target_row_assets = apply_asset_mappings(source_row, eminfra_client, counter=i+1)
-        target_row_relaties = apply_relation_mappings(source_row, eminfra_client, counter=i+1)
+        # Fetch asset from EMInfra
+        asset = get_asset_from_row(source_row, eminfra_client)
+
+        target_row_assets = apply_asset_mappings(source_row, asset, eminfra_client, counter=i+1)
+        target_row_relaties = apply_relation_mappings(source_row, asset, eminfra_client, counter=i+1)
         row_num = start_row + i
         
         for col_idx, header in enumerate(target_headers_assets, 1):
@@ -74,7 +92,7 @@ def write_target_rows(rows: List[Dict[str, Any]], eminfra_client: EMInfraClient)
 
 def main():
     # Test with first X rows only
-    LIMIT = 1
+    LIMIT = 100
     
     print(f"Reading source from {SOURCE_FILE} [{SOURCE_SHEET}] (limit={LIMIT})...")
     source_rows = read_source_rows(limit=LIMIT)
