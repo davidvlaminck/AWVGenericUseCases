@@ -3,7 +3,7 @@ Runner script to apply Toegangsprocedure mappings from source Excel to template.
 Uses EMInfraClient to fetch asset data for isActief, geometry, and toestand.
 """
 
-import datetime
+from datetime import datetime
 import openpyxl
 from pathlib import Path
 from typing import Dict, Any, List
@@ -14,7 +14,7 @@ from API.auth.enums import AuthType, Environment
 from mapping_functions import apply_all_mappings
 
 DAVIE_AANLEVERING = 'DA-2026-XXXXX'
-TIMESTAMP = datetime.now().strftime("%Y%m%d")
+TIMESTAMP = datetime.today().strftime("%Y%m%d")
 BASE_DIR = Path(__file__).parent
 SOURCE_FILE = BASE_DIR / "Toegang sites AWV_incl_betrokkenen.xlsx"
 TEMPLATE_FILE = BASE_DIR / "Toegangsprocedure_template.xlsx"
@@ -66,6 +66,10 @@ def write_target_rows(rows: List[Dict[str, Any]], eminfra_client: EMInfraClient)
         for col_idx, header in enumerate(target_headers, 1):
             if header in target_row:
                 ws.cell(row=row_num, column=col_idx, value=target_row[header])
+
+        # todo development: break out after 20 iterations
+        if i == 20:
+            break
     
     wb.save(OUTPUT_FILE)
     print(f"Written {len(rows)} rows to {OUTPUT_FILE}")
@@ -82,7 +86,7 @@ def main():
     # Initialize EMInfra client - settings file auto-discovered in ./config/ or parent dirs
     print("Initializing EMInfra client (TEI environment, JWT auth)...")
     eminfra_client = EMInfraClient(
-        env=Environment.TEI, 
+        env=Environment.PRD,
         auth_type=AuthType.JWT,
         settings_path="settings_AWV_applications.json"  # Auto-resolved from ./config/ or parent dirs
     )
