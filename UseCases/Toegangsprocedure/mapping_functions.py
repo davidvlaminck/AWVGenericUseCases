@@ -14,6 +14,7 @@ import re
 from shapely import wkt
 from shapely.errors import ShapelyError
 
+from utils.asset_helpers import generate_aim_id
 
 if TYPE_CHECKING:
     from API.clients.eminfra.EMInfraDomain import AssetDTO, AssetDTOToestand
@@ -120,10 +121,13 @@ def map_toestand(asset: "AssetDTO") -> Optional[str]:
 # Direct mappings (1:1 from source)
 # ──────────────────────────────────────────────────────────────
 
-def map_assetId_identificator(asset: AssetDTO, prefix: str, counter: str) -> str:
+def map_assetId_identificator(prefix: str, counter: str) -> str:
     """Add a counter."""
     return f'{prefix}_{counter}'
 
+def map_assetId_identificator_relatie(asset: AssetDTO, prefix: str, counter: str) -> str:
+    """Add a counter."""
+    return f'{prefix}_{asset.uuid}-{counter}'
 
 def map_naam(sitecode: Optional[str], sitenaam: Optional[str]) -> Optional[str]:
     """Concatenate Sitecode (preferred) and Sitenaam → naam."""
@@ -285,7 +289,7 @@ def apply_asset_mappings(row: dict, eminfra_client, counter: int = 1) -> dict:
     # Mappings that don't need asset
     result["typeURI"] = map_typeURI()
     result["assetId.toegekendDoor"] = map_assetId_toegekendDoor()
-    result["assetId.identificator"] = map_assetId_identificator(asset=asset, prefix='Toegangsprocedure', counter=str(counter))
+    result["assetId.identificator"] = map_assetId_identificator(prefix='Toegangsprocedure', counter=str(counter))
     result["naam"] = map_naam(row.get("Sitecode"), row.get("Sitenaam"))
     result["omschrijving"] = map_omschrijving(
         row.get("Omschrijving - Toegang"),
@@ -302,13 +306,7 @@ def apply_asset_mappings(row: dict, eminfra_client, counter: int = 1) -> dict:
     )
     result["toegangstijden[].toegangstijden"] = map_toegangstijden(row.get("Toegangstijden"))
     result["toegangstijden[].opmerking"] = map_toegangstijden_opmerking(row.get("Toegangstijden"))
-    # result["bijlage[].nota"] = map_bijlage_nota(
-    #     row.get("Omschrijving - Lokaal"),
-    #     row.get("Omschrijving - Parkeren")
-    # )
-    # result["bijlage[].type"] = map_bijlage_type()
-    # result["bijlage[].website"] = map_bijlage_website()
-    
+
     # Mappings that need asset
     result["isActief"] = map_isActief(asset)
     result["geometry"] = map_geometry(asset, eminfra_client)
@@ -331,12 +329,12 @@ def apply_relation_mappings(row: dict, eminfra_client, counter: int = 1) -> dict
     result = {}
 
     result["typeURI"] = 'https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftToegangsprocedure'
-    result["assetId.identificator"] = map_assetId_identificator(asset=asset, prefix='HeeftToegangsprocedure', counter=str(counter))
+    result["assetId.identificator"] = map_assetId_identificator_relatie(asset=asset, prefix='HeeftToegangsprocedure', counter=str(counter))
     result["assetId.toegekendDoor"] = map_assetId_toegekendDoor()
     result["bron.typeURI"] = asset.type.uri if asset else None
-    result["bronAssetId.identificator"] = asset.uuid if asset else None
+    result["bronAssetId.identificator"] = generate_aim_id(uuid=asset.uuid, type_uri=asset.type.uri) if asset else None
     result["doel.typeURI"] = 'https://wegenenverkeer.data.vlaanderen.be/ns/implementatieelement#Toegangsprocedure'
-    result["doelAssetId.identificator"] = map_assetId_identificator(asset=asset, prefix='Toegangsprocedure', counter=str(counter))
-    result["isActief"] = 'true'
+    result["doelAssetId.identificator"] = map_assetId_identificator(prefix='Toegangsprocedure', counter=str(counter))
+    result["isActief"] = 'True'
 
     return result
