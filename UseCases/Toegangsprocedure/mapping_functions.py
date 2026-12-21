@@ -10,7 +10,10 @@ which should be retrieved via `eminfra_client.asset_service.get_asset_by_uuid(uu
 
 from typing import Optional, Any, TYPE_CHECKING
 
-from pandas.io.json import _normalize
+import re
+from shapely import wkt
+from shapely.errors import ShapelyError
+
 
 if TYPE_CHECKING:
     from API.clients.eminfra.EMInfraDomain import AssetDTO, AssetDTOToestand
@@ -41,13 +44,52 @@ def map_isActief(asset: "AssetDTO") -> str:
     return 'false'
 
 
-def map_geometry(asset: "AssetDTO", eminfra_client) -> Optional[str]:
+def _wkt_to_centroid(wkt_string: str):
+    """
+    Parse a WKT or EWKT string into a Shapely geometry, validate it,
+    and return its centroid as a Point geometry.
+
+    EWKT format: SRID=<srid>;<wkt_geometry> (e.g. SRID=31370;POINT Z(219502.9 177407.4 0))
+    The SRID prefix is stripped before parsing; the identifier is extracted but
+    Shapely does not store SRID metadata on the geometry object itself.
+
+    Works for Point, LineString, Polygon, and other geometry types.
+    Returns None if the input is invalid or cannot be parsed.
+
+    :param wkt_string: Geometry in WKT or EWKT format
+    :return: Shapely Point geometry (centroid) or None
+    """
+    if not wkt_string or not isinstance(wkt_string, str):
+        return None
+
+    srid = None
+    geometry_part = wkt_string.strip()
+
+    # Detect and extract EWKT SRID prefix: SRID=<number>;
+    ewkt_match = re.match(r'^SRID=\s*(\d+)\s*;\s*(.*)$', geometry_part, re.IGNORECASE | re.DOTALL)
+    if ewkt_match:
+        srid = int(ewkt_match.group(1))
+        geometry_part = ewkt_match.group(2).strip()
+
+    try:
+        geom = wkt.loads(geometry_part)
+    except ShapelyError:
+        return None
+
+    if not geom.is_valid:
+        return None
+
+    return f'SRID={srid};{geom.centroid}'
+
+
+def map_geometry(asset: AssetDTO, eminfra_client) -> Optional[str]:
     """Get geometry WKT from asset via GeometrieService."""
     try:
         geometrie_kenmerk = eminfra_client.geometrie_service.get_geometrie(asset)
         if geometrie_kenmerk and geometrie_kenmerk.logs:
             # Return the WKT from the first log
-            return geometrie_kenmerk.logs[0].wkt
+            wkt = geometrie_kenmerk.logs[0].wkt
+            return _wkt_to_centroid(wkt_string=wkt)
     except Exception:
         pass
     return None
