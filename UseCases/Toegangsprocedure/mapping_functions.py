@@ -41,8 +41,8 @@ def map_assetId_toegekendDoor() -> str:
 def map_isActief(asset: "AssetDTO") -> str:
     """Get active status from AssetDTO."""
     if asset.actief:
-        return 'true'
-    return 'false'
+        return 'True'
+    return 'False'
 
 
 def _wkt_to_centroid(wkt_string: str):
@@ -125,9 +125,9 @@ def map_assetId_identificator(prefix: str, counter: str) -> str:
     """Add a counter."""
     return f'{prefix}_{counter}'
 
-def map_assetId_identificator_relatie(asset: AssetDTO, prefix: str, counter: str) -> str:
+def map_assetId_identificator_relatie(prefix: str, bron_asset: AssetDTO, doel_asset_prefix: str, doel_asset_counter) -> str:
     """Add a counter."""
-    return f'{prefix}_{asset.uuid}-{counter}'
+    return f'{prefix}_{bron_asset.uuid}-{doel_asset_prefix}_{doel_asset_counter}'
 
 def map_naam(sitecode: Optional[str], sitenaam: Optional[str]) -> Optional[str]:
     """Concatenate Sitecode (preferred) and Sitenaam → naam."""
@@ -309,7 +309,7 @@ def apply_relation_mappings(row: dict, asset: AssetDTO, eminfra_client, counter:
     result = {}
 
     result["typeURI"] = 'https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftToegangsprocedure'
-    result["assetId.identificator"] = map_assetId_identificator_relatie(asset=asset, prefix='HeeftToegangsprocedure', counter=str(counter))
+    result["assetId.identificator"] = map_assetId_identificator_relatie(prefix='HeeftToegangsprocedure', bron_asset=asset, doel_asset_prefix='Toegangsprocedure', doel_asset_counter=str(counter))
     result["assetId.toegekendDoor"] = map_assetId_toegekendDoor()
     result["bron.typeURI"] = asset.type.uri if asset else None
     result["bronAssetId.identificator"] = generate_aim_id(uuid=asset.uuid, type_uri=asset.type.uri) if asset else None
