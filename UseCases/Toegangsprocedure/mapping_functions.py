@@ -82,7 +82,10 @@ def _wkt_to_centroid(wkt_string: str):
     if not geom.is_valid:
         return None
 
-    return f'SRID={srid};{geom.centroid}'
+    geom_centroid = geom.centroid
+    geom_centroid_3D = shapely.force_3d(geom_centroid, z=0.0)
+
+    return f'SRID={srid};{geom_centroid_3D}'
 
 
 def map_geometry(asset: AssetDTO, eminfra_client) -> Optional[str]:
