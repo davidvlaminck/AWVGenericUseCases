@@ -18,7 +18,7 @@ TIMESTAMP = datetime.today().strftime("%Y%m%d")
 BASE_DIR = Path(__file__).parent
 SOURCE_FILE = BASE_DIR / "Toegang sites AWV_incl_betrokkenen.xlsx"
 TEMPLATE_FILE = BASE_DIR / "Toegangsprocedure_template.xlsx"
-OUTPUT_FILE = BASE_DIR / f"{DAVIE_AANLEVERING}_{TIMESTAMP}_Toegangsprocedure_output.xlsx"
+OUTPUT_FILE = BASE_DIR / 'out' / f"{DAVIE_AANLEVERING}_{TIMESTAMP}_Toegangsprocedure_output.xlsx"
 SOURCE_SHEET = "Toegang sites_betrokkenen"
 TARGET_SHEET = "imp#Toegangsprocedure"
 
@@ -67,17 +67,13 @@ def write_target_rows(rows: List[Dict[str, Any]], eminfra_client: EMInfraClient)
             if header in target_row:
                 ws.cell(row=row_num, column=col_idx, value=target_row[header])
 
-        # todo development: break out after 20 iterations
-        if i == 20:
-            break
-    
     wb.save(OUTPUT_FILE)
     print(f"Written {len(rows)} rows to {OUTPUT_FILE}")
 
 
 def main():
-    # Test with first 5 rows only
-    LIMIT = 5
+    # Test with first X rows only
+    LIMIT = None
     
     print(f"Reading source from {SOURCE_FILE} [{SOURCE_SHEET}] (limit={LIMIT})...")
     source_rows = read_source_rows(limit=LIMIT)
