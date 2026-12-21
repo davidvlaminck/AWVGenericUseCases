@@ -154,21 +154,17 @@ def map_toegangstijden(toegangstijden: Optional[str]) -> Optional[str]:
         "diensturen": "tijdens-kantooruren",
         "kantooruren": "tijdens-kantooruren",
     }
-    if not toegangstijden:
-        return None
+    toegangstijden_array = set()
     toegangstijden = toegangstijden.strip().lower()
     for key, mapped_value in mapping_toegangstijden.items():
         if key in toegangstijden:
-            return mapped_value
-    # todo
-    return None
+            toegangstijden_array.add(mapped_value)
+    return '|'.join(toegangstijden_array) if toegangstijden_array else None
 
 
 def map_toegangstijden_opmerking(toegangstijden: Optional[str]) -> Optional[str]:
     """Create opmerking from access times."""
-    if not toegangstijden:
-        return None
-    return f"Toegangstijden: {toegangstijden}"
+    return toegangstijden if toegangstijden else None
 
 
 def map_bijlage_nota(omschrijving_lokaal: Optional[str], omschrijving_parkeren: Optional[str]) -> Optional[str]:
