@@ -10,6 +10,8 @@ which should be retrieved via `eminfra_client.asset_service.get_asset_by_uuid(uu
 
 from typing import Optional, Any, TYPE_CHECKING
 
+from pandas.io.json import _normalize
+
 if TYPE_CHECKING:
     from API.clients.eminfra.EMInfraDomain import AssetDTO, AssetDTOToestand
 
@@ -32,9 +34,11 @@ def map_assetId_toegekendDoor() -> str:
 # Mappings that require AssetDTO from EMInfra
 # ──────────────────────────────────────────────────────────────
 
-def map_isActief(asset: "AssetDTO") -> bool:
+def map_isActief(asset: "AssetDTO") -> str:
     """Get active status from AssetDTO."""
-    return asset.actief
+    if asset.actief:
+        return 'true'
+    return 'false'
 
 
 def map_geometry(asset: "AssetDTO", eminfra_client) -> Optional[str]:
@@ -48,11 +52,25 @@ def map_geometry(asset: "AssetDTO", eminfra_client) -> Optional[str]:
         pass
     return None
 
+def _normalize_toestand(toestand: "AssetDTOToestand") -> str:
+    """Normalize toestand value to expected string."""
+    mapping_toestand = {
+        "IN_ONTWERP": "in-ontwerp",
+        "GEPLAND": "gepland",
+        "GEANNULEERD": "geannuleerd",
+        "IN_OPBOUW": "in-opbouw",
+        "IN_GEBRUIK": "in-gebruik",
+        "VERWIJDERD": "verwijderd",
+        "OVERGEDRAGEN": "overgedragen",
+        "UIT_GEBRUIK": "uit-gebruik"
+    }
+    return mapping_toestand.get(toestand, str(toestand))  # Fallback to string representation
+
 
 def map_toestand(asset: "AssetDTO") -> Optional[str]:
     """Get toestand from AssetDTO (preferred) or fallback to default 'in-gebruik'."""
     if asset.toestand is not None:
-        return asset.toestand.value
+        return _normalize_toestand(asset.toestand)
     return 'in-gebruik'
 
 
@@ -61,8 +79,8 @@ def map_toestand(asset: "AssetDTO") -> Optional[str]:
 # ──────────────────────────────────────────────────────────────
 
 def map_assetId_identificator(asset: AssetDTO, counter: str) -> str:
-    """Concatenate the first 8 charachters of the UUID and a counter."""
-    return f'Toegangsprocedure_{asset.uuid[:8]}_{counter}'
+    """Add a counter."""
+    return f'Toegangsprocedure_{counter}'
 
 
 def map_naam(sitecode: Optional[str], sitenaam: Optional[str]) -> Optional[str]:
@@ -120,12 +138,9 @@ def map_aandachtspunt(omschrijving_parkeren: Optional[str], omschrijving_toegang
     # Priority: explicit Aandachtspunten column, then Omschrijving - Parkeren, then Omschrijving - Toegang
     aandachtspunten_array = set()
     mapping_aandachtspunten = {
-        "botser nodig": "botser-nodig",
-        "botser-nodig": "botser-nodig",
         "bots": "botser-nodig",
-        "hoogtewerker nodig": "hoogtewerker-nodig",
-        "hoogtewerker-nodig": "hoogtewerker-nodig",
         "hoogtewerker": "hoogtewerker-nodig",
+        "hoogte werker": "hoogtewerker-nodig",
         "niet machinaal bereikbaar": "niet-machinaal-bereikbaar",
         "niet-machinaal-bereikbaar": "niet-machinaal-bereikbaar",
     }
