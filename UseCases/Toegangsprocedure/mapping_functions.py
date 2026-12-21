@@ -106,7 +106,7 @@ def _normalize_toestand(toestand: "AssetDTOToestand") -> str:
         "OVERGEDRAGEN": "overgedragen",
         "UIT_GEBRUIK": "uit-gebruik"
     }
-    return mapping_toestand.get(toestand, str(toestand))  # Fallback to string representation
+    return mapping_toestand.get(toestand.value, 'in-gebruik')
 
 
 def map_toestand(asset: "AssetDTO") -> Optional[str]:
@@ -120,9 +120,9 @@ def map_toestand(asset: "AssetDTO") -> Optional[str]:
 # Direct mappings (1:1 from source)
 # ──────────────────────────────────────────────────────────────
 
-def map_assetId_identificator(asset: AssetDTO, counter: str) -> str:
+def map_assetId_identificator(asset: AssetDTO, prefix: str, counter: str) -> str:
     """Add a counter."""
-    return f'Toegangsprocedure_{counter}'
+    return f'{prefix}_{counter}'
 
 
 def map_naam(sitecode: Optional[str], sitenaam: Optional[str]) -> Optional[str]:
@@ -265,7 +265,7 @@ def get_asset_from_row(row: dict, eminfra_client) -> Optional["AssetDTO"]:
         return None
 
 
-def apply_all_mappings(row: dict, eminfra_client, counter: int = 1) -> dict:
+def apply_asset_mappings(row: dict, eminfra_client, counter: int = 1) -> dict:
     """
     Apply all mappings to a row and return complete target row.
     
@@ -285,7 +285,7 @@ def apply_all_mappings(row: dict, eminfra_client, counter: int = 1) -> dict:
     # Mappings that don't need asset
     result["typeURI"] = map_typeURI()
     result["assetId.toegekendDoor"] = map_assetId_toegekendDoor()
-    result["assetId.identificator"] = map_assetId_identificator(asset=asset, counter=str(counter))
+    result["assetId.identificator"] = map_assetId_identificator(asset=asset, prefix='Toegangsprocedure', counter=str(counter))
     result["naam"] = map_naam(row.get("Sitecode"), row.get("Sitenaam"))
     result["omschrijving"] = map_omschrijving(
         row.get("Omschrijving - Toegang"),
@@ -313,5 +313,30 @@ def apply_all_mappings(row: dict, eminfra_client, counter: int = 1) -> dict:
     result["isActief"] = map_isActief(asset)
     result["geometry"] = map_geometry(asset, eminfra_client)
     result["toestand"] = map_toestand(asset)
+
+    return result
+
+def apply_relation_mappings(row: dict, eminfra_client, counter: int = 1) -> dict:
+    """
+    Apply all mappings to a row for relation sheet and return complete target row.
+
+    Args:
+        row: Dictionary of source column values
+        eminfra_client: EMInfraClient instance for fetching asset data
+        counter: Row counter for generating assetId.identificator
+    """
+    # Fetch asset from EMInfra
+    asset = get_asset_from_row(row, eminfra_client)
+
+    result = {}
+
+    result["typeURI"] = 'https://wegenenverkeer.data.vlaanderen.be/ns/onderdeel#HeeftToegangsprocedure'
+    result["assetId.identificator"] = map_assetId_identificator(asset=asset, prefix='HeeftToegangsprocedure', counter=str(counter))
+    result["assetId.toegekendDoor"] = map_assetId_toegekendDoor()
+    result["bron.typeURI"] = asset.type.uri if asset else None
+    result["bronAssetId.identificator"] = asset.uuid if asset else None
+    result["doel.typeURI"] = 'https://wegenenverkeer.data.vlaanderen.be/ns/implementatieelement#Toegangsprocedure'
+    result["doelAssetId.identificator"] = map_assetId_identificator(asset=asset, prefix='Toegangsprocedure', counter=str(counter))
+    result["isActief"] = 'true'
 
     return result
