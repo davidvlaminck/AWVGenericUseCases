@@ -46,8 +46,7 @@ def map_geometry(asset: "AssetDTO", eminfra_client) -> Optional[str]:
             return geometrie_kenmerk.logs[0].wkt
     except Exception:
         pass
-    # Fallback to default placeholder
-    return "POINT Z (200000 200000 0)"
+    return None
 
 
 def map_toestand(asset: "AssetDTO") -> Optional[str]:
@@ -92,22 +91,24 @@ def map_omschrijving(omschrijving_toegang: Optional[str], omschrijving_lokaal: O
 
 def map_typeBadge(badge: Optional[str]) -> Optional[str]:
     """Map Badge → typeBadge[]."""
+    output_set = set()
     if not badge:
         return None
     badge_lower = badge.lower()
     if "badge" in badge_lower:
-        return "facilitair-bedrijf"
-    return None
+        output_set.add("facilitair-bedrijf")
+    return '|'.join(output_set) if output_set else None
 
 
 def map_typeSleutel(sleutel: Optional[str]) -> Optional[str]:
     """Map Sleutel → typeSleutel[]."""
+    output_set = set()
     if not sleutel:
         return None
     sleutel_lower = sleutel.lower()
     if "yale" in sleutel_lower:
-        return "yale-5"
-    return None
+        output_set.add("yale-5")
+    return '|'.join(output_set) if output_set else None
 
 
 # ──────────────────────────────────────────────────────────────
@@ -117,6 +118,7 @@ def map_typeSleutel(sleutel: Optional[str]) -> Optional[str]:
 def map_aandachtspunt(omschrijving_parkeren: Optional[str], omschrijving_toegang: Optional[str], aandachtspunten: Optional[str]) -> Optional[str]:
     """Map Aandachtspunten → aandachtspunt[] with normalization."""
     # Priority: explicit Aandachtspunten column, then Omschrijving - Parkeren, then Omschrijving - Toegang
+    aandachtspunten_array = set()
     mapping_aandachtspunten = {
         "botser nodig": "botser-nodig",
         "botser-nodig": "botser-nodig",
@@ -139,8 +141,8 @@ def map_aandachtspunt(omschrijving_parkeren: Optional[str], omschrijving_toegang
     for text_field in candidate_text_fields:
         for key, mapped_value in mapping_aandachtspunten.items():
             if key in text_field:
-                return mapped_value
-    return None
+                aandachtspunten_array.add(mapped_value)
+    return '|'.join(aandachtspunten_array) if aandachtspunten_array else None
 
 
 def map_toegangstijden(toegangstijden: Optional[str]) -> Optional[str]:
