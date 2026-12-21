@@ -92,7 +92,7 @@ def write_target_rows(rows: List[Dict[str, Any]], eminfra_client: EMInfraClient)
 
 def main():
     # Test with first X rows only
-    LIMIT = 100
+    LIMIT = None
     
     print(f"Reading source from {SOURCE_FILE} [{SOURCE_SHEET}] (limit={LIMIT})...")
     source_rows = read_source_rows(limit=LIMIT)
