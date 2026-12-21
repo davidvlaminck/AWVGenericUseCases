@@ -50,27 +50,30 @@ def map_geometry(asset: "AssetDTO", eminfra_client) -> Optional[str]:
     return "POINT Z (200000 200000 0)"
 
 
-def map_toestand(asset: "AssetDTO", eminfra_toestand: Optional[str] = None, toestand: Optional[str] = None) -> Optional[str]:
-    """Get toestand from AssetDTO (preferred) or fallback to source columns."""
+def map_toestand(asset: "AssetDTO") -> Optional[str]:
+    """Get toestand from AssetDTO (preferred) or fallback to default 'in-gebruik'."""
     if asset.toestand is not None:
         return asset.toestand.value
-    return eminfra_toestand or toestand
+    return 'in-gebruik'
 
 
 # ──────────────────────────────────────────────────────────────
 # Direct mappings (1:1 from source)
 # ──────────────────────────────────────────────────────────────
 
-def map_assetId_identificator(asset: Optional["AssetDTO"] = None, counter: Optional[str] = None) -> Optional[str]:
-    """Use asset UUID from EMInfra if available, otherwise generate from counter."""
-    if asset and asset.uuid:
-        return asset.uuid
-    return f'Toegangsprocedure_{counter}' if counter else None
+def map_assetId_identificator(asset: AssetDTO, counter: str) -> str:
+    """Concatenate the first 8 charachters of the UUID and a counter."""
+    return f'Toegangsprocedure_{asset.uuid[:8]}_{counter}'
 
 
 def map_naam(sitecode: Optional[str], sitenaam: Optional[str]) -> Optional[str]:
-    """Map Sitecode (preferred) or Sitenaam → naam."""
-    return sitecode or sitenaam
+    """Concatenate Sitecode (preferred) and Sitenaam → naam."""
+    name_parts = []
+    if sitecode:
+        name_parts.append(sitecode)
+    if sitenaam:
+        name_parts.append(sitenaam)
+    return " - ".join(name_parts) if name_parts else None
 
 
 def map_omschrijving(omschrijving_toegang: Optional[str], omschrijving_lokaal: Optional[str], omschrijving_parkeren: Optional[str], aandachtspunten: Optional[str]) -> Optional[str]:
@@ -229,11 +232,7 @@ def apply_all_mappings(row: dict, eminfra_client, counter: int = 1) -> dict:
     if asset:
         result["isActief"] = map_isActief(asset)
         result["geometry"] = map_geometry(asset, eminfra_client)
-        result["toestand"] = map_toestand(
-            asset,
-            row.get("eminfra.toestand"),
-            row.get("toestand")
-        )
+        result["toestand"] = map_toestand(asset)
     else:
         # Fallbacks when asset not found
         result["isActief"] = True
