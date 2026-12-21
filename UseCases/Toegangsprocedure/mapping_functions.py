@@ -235,22 +235,16 @@ def apply_all_mappings(row: dict, eminfra_client, counter: int = 1) -> dict:
     )
     result["toegangstijden[].toegangstijden"] = map_toegangstijden(row.get("Toegangstijden"))
     result["toegangstijden[].opmerking"] = map_toegangstijden_opmerking(row.get("Toegangstijden"))
-    result["bijlage[].nota"] = map_bijlage_nota(
-        row.get("Omschrijving - Lokaal"),
-        row.get("Omschrijving - Parkeren")
-    )
-    result["bijlage[].type"] = map_bijlage_type()
-    result["bijlage[].website"] = map_bijlage_website()
+    # result["bijlage[].nota"] = map_bijlage_nota(
+    #     row.get("Omschrijving - Lokaal"),
+    #     row.get("Omschrijving - Parkeren")
+    # )
+    # result["bijlage[].type"] = map_bijlage_type()
+    # result["bijlage[].website"] = map_bijlage_website()
     
     # Mappings that need asset
-    if asset:
-        result["isActief"] = map_isActief(asset)
-        result["geometry"] = map_geometry(asset, eminfra_client)
-        result["toestand"] = map_toestand(asset)
-    else:
-        # Fallbacks when asset not found
-        result["isActief"] = True
-        result["geometry"] = "POINT Z (200000 200000 0)"
-        result["toestand"] = row.get("eminfra.toestand") or row.get("toestand")
+    result["isActief"] = map_isActief(asset)
+    result["geometry"] = map_geometry(asset, eminfra_client)
+    result["toestand"] = map_toestand(asset)
     
     return result
