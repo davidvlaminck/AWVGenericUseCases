@@ -8,7 +8,7 @@ Functions that need EMInfra data accept an `asset` (AssetDTO) parameter
 which should be retrieved via `eminfra_client.asset_service.get_asset_by_uuid(uuid)`.
 """
 
-from typing import Optional, Any, TYPE_CHECKING
+from typing import Optional, TYPE_CHECKING
 
 import re
 
