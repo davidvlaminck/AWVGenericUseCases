@@ -156,13 +156,13 @@ def map_toegangstijden(toegangstijden: Optional[str]) -> Optional[str]:
         "diensturen": "tijdens-kantooruren",
         "kantooruren": "tijdens-kantooruren",
     }
-    toegangstijden_array = set()
-    toegangstijden = toegangstijden.strip().lower()
-    for key, mapped_value in mapping_toegangstijden.items():
-        if key in toegangstijden:
-            toegangstijden_array.add(mapped_value)
-    return '|'.join(toegangstijden_array) if toegangstijden_array else None
-
+    toegangstijden_set = set()
+    if toegangstijden:
+        toegangstijden = toegangstijden.strip().lower()
+        for key, mapped_value in mapping_toegangstijden.items():
+            if key in toegangstijden:
+                toegangstijden_set.add(mapped_value)
+        return '|'.join(toegangstijden_set) if toegangstijden_set else None
 
 def map_toegangstijden_opmerking(toegangstijden: Optional[str]) -> Optional[str]:
     """Create opmerking from access times."""
@@ -203,7 +203,7 @@ def get_asset_from_row(row: dict, eminfra_client) -> Optional["AssetDTO"]:
     if not uuid:
         return None
     try:
-        return eminfra_client.asset_service.get_asset_by_uuid(uuid)
+        return eminfra_client.asset_service.get_asset_by_uuid(asset_uuid=uuid)
     except Exception:
         return None
 
