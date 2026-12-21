@@ -3,6 +3,7 @@ Runner script to apply Toegangsprocedure mappings from source Excel to template.
 Uses EMInfraClient to fetch asset data for isActief, geometry, and toestand.
 """
 
+import datetime
 import openpyxl
 from pathlib import Path
 from typing import Dict, Any, List
@@ -12,11 +13,12 @@ from API.auth.enums import AuthType, Environment
 
 from mapping_functions import apply_all_mappings
 
-
+DAVIE_AANLEVERING = 'DA-2026-XXXXX'
+TIMESTAMP = datetime.now().strftime("%Y%m%d")
 BASE_DIR = Path(__file__).parent
 SOURCE_FILE = BASE_DIR / "Toegang sites AWV_incl_betrokkenen.xlsx"
 TEMPLATE_FILE = BASE_DIR / "Toegangsprocedure_template.xlsx"
-OUTPUT_FILE = BASE_DIR / "Toegangsprocedure_output.xlsx"
+OUTPUT_FILE = BASE_DIR / f"{DAVIE_AANLEVERING}_{TIMESTAMP}_Toegangsprocedure_output.xlsx"
 SOURCE_SHEET = "Toegang sites_betrokkenen"
 TARGET_SHEET = "imp#Toegangsprocedure"
 
