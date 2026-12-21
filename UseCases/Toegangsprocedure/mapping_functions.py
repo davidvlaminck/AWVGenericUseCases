@@ -11,6 +11,8 @@ which should be retrieved via `eminfra_client.asset_service.get_asset_by_uuid(uu
 from typing import Optional, Any, TYPE_CHECKING
 
 import re
+
+import shapely
 from shapely import wkt
 from shapely.errors import ShapelyError
 
@@ -73,7 +75,7 @@ def _wkt_to_centroid(wkt_string: str):
         geometry_part = ewkt_match.group(2).strip()
 
     try:
-        geom = wkt.loads(geometry_part)
+        geom = shapely.force_3d(wkt.loads(geometry_part), z=0.0)
     except ShapelyError:
         return None
 
