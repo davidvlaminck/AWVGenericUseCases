@@ -17,6 +17,7 @@ from shapely import wkt
 from shapely.errors import ShapelyError
 
 from utils.asset_helpers import generate_aim_id
+from utils.eigenschap_helpers import replace_non_alphanumeric
 
 if TYPE_CHECKING:
     from API.clients.eminfra.EMInfraDomain import AssetDTO, AssetDTOToestand
@@ -136,10 +137,10 @@ def map_naam(sitecode: Optional[str], sitenaam: Optional[str]) -> Optional[str]:
     """Concatenate Sitecode (preferred) and Sitenaam → naam."""
     name_parts = []
     if sitecode:
-        sitecode = sitecode.replace(" ", "_")  # Remove spaces from sitecode
+        sitecode = replace_non_alphanumeric(sitecode)
         name_parts.append(sitecode)
     if sitenaam:
-        sitenaam = sitenaam.replace(" ", "_")  # Remove spaces from sitenaam
+        sitenaam = replace_non_alphanumeric(sitenaam)
         name_parts.append(sitenaam)
     return "-".join(name_parts) if name_parts else None
 
