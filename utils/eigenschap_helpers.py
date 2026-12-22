@@ -1,5 +1,21 @@
 import re
 
+def replace_non_alphanumeric(text: str) -> str:
+    """
+    Replace all non-alphanumeric characters in the given string with an underscore.
+
+    Args:
+        text: The input string to sanitize.
+
+    Returns:
+        A new string where every sequence of non-alphanumeric characters is replaced
+        with a single underscore placeholder.
+    """
+    # [^a-zA-Z0-9]+ matches one or more characters that are NOT letters (a-z, A-Z)
+    # or digits (0-9). Each such run is replaced with a single "_".
+    return re.sub(r'[^a-zA-Z0-9]+', '_', text)
+
+
 def validate_ean(ean: str) -> bool:
     """
     Valideer een 18 digit Elektrisch aansluitnummer (EAN).
