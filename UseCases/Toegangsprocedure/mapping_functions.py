@@ -139,7 +139,7 @@ def map_naam(sitecode: Optional[str], sitenaam: Optional[str]) -> Optional[str]:
         name_parts.append(sitecode)
     if sitenaam:
         name_parts.append(sitenaam)
-    return " - ".join(name_parts) if name_parts else None
+    return "-".join(name_parts) if name_parts else None
 
 
 def map_omschrijving(omschrijving_toegang: Optional[str], omschrijving_lokaal: Optional[str], omschrijving_parkeren: Optional[str], aandachtspunten: Optional[str], sleutel: Optional[str]) -> Optional[str]:
