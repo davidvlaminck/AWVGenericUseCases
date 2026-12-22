@@ -41,10 +41,8 @@ def map_assetId_toegekendDoor() -> str:
 # ──────────────────────────────────────────────────────────────
 
 def map_isActief(asset: "AssetDTO") -> str:
-    """Get active status from AssetDTO."""
-    if asset.actief:
-        return 'True'
-    return 'False'
+    """Map default to True, new assets can't be inactive."""
+    return 'True'
 
 
 def _wkt_to_centroid(wkt_string: str):
