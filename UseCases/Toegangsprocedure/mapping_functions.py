@@ -142,7 +142,7 @@ def map_naam(sitecode: Optional[str], sitenaam: Optional[str]) -> Optional[str]:
     return " - ".join(name_parts) if name_parts else None
 
 
-def map_omschrijving(omschrijving_toegang: Optional[str], omschrijving_lokaal: Optional[str], omschrijving_parkeren: Optional[str], aandachtspunten: Optional[str]) -> Optional[str]:
+def map_omschrijving(omschrijving_toegang: Optional[str], omschrijving_lokaal: Optional[str], omschrijving_parkeren: Optional[str], aandachtspunten: Optional[str], sleutel: Optional[str]) -> Optional[str]:
     """Combine description fields into omschrijving."""
     parts = []
     if omschrijving_toegang:
@@ -153,6 +153,8 @@ def map_omschrijving(omschrijving_toegang: Optional[str], omschrijving_lokaal: O
         parts.append(f"Parkeren: {omschrijving_parkeren}")
     if aandachtspunten:
         parts.append(f"Aandachtspunten: {aandachtspunten}")
+    if sleutel:
+        parts.append(f"Sleutel: {sleutel}")
     return "\n".join(parts) if parts else None
 
 
@@ -280,7 +282,8 @@ def apply_asset_mappings(row: dict, asset: AssetDTO, eminfra_client, counter: in
         row.get("Omschrijving - Toegang"),
         row.get("Omschrijving - Lokaal"),
         row.get("Omschrijving - Parkeren"),
-        row.get("Aandachtspunten")
+        row.get("Aandachtspunten"),
+        row.get("Sleutel")
     )
     result["typeSleutel[]"] = map_typeSleutel(row.get("Sleutel"))
     result["typeBadge[]"] = map_typeBadge(row.get("Sleutel"))
